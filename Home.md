@@ -1,11 +1,11 @@
 ### Team 1 | Deck Builders
 
-| Team | | Deck Builders | Tournament Prose | Bread and Butter
-| Scrum Master | | [Emmett](https://github.com/emmettirl) | Z | Drew | 
+| Team | | Deck Builders | Tournament Prose | Bread and Butter |
 |----------|----------|----------|----------|----------|
+| Scrum Master | | [Emmett](https://github.com/emmettirl) | [Z](https://github.com/L26Z) | [Drew](https://github.com/soma-code) | 
 | | | | | |
-| | | Dara | Aidan | Cath | |
-| | | James | Cara | Dave | |
-| | | Nick | Graham | Nash | |
-| | | Nena | Micky | | |
-| | | Sinéad | | | |
+| | | Dara | [Aidan](https://github.com/cruxlime) | [Cath](https://github.com/Nyan-Cath) | 
+| | | [James](https://github.com/jkeane111) | [Cara](https://github.com/IdeasGirlCara) | Dave | 
+| | | [Nick](https://github.com/NickGMeade) | [Graham](https://github.com/GrahamMOH) | Nash | 
+| | | [Nena](https://github.com/NenaTheSilent) | [Micky](https://github.com/MichealMurph) | | 
+| | | [Sinéad](https://github.com/VonJellybean) | | | 
