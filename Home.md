@@ -1,4 +1,4 @@
-### Team 1 | Deck Builders
+### Teams
 
 | Team | | Deck Builders | Tournament Prose | Bread and Butter |
 |----------|----------|----------|----------|----------|
