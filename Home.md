@@ -2,6 +2,7 @@
 
 | Team | | Deck Builders | Tournament Prose | Bread and Butter |
 |----------|----------|----------|----------|----------|
+| | | | | |
 | Scrum Master | | [Emmett](https://github.com/emmettirl) | [Z](https://github.com/L26Z) | [Drew](https://github.com/soma-code) | 
 | | | | | |
 | | | Dara | [Aidan](https://github.com/cruxlime) | [Cath](https://github.com/Nyan-Cath) | 
