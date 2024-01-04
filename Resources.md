@@ -45,7 +45,7 @@
 ***
 
 ## Misc
-* **[Project Meeting Slides](https://docs.google.com/presentation/d/1_5l7nr3f34bl-zSfqBtAuV4228g4Oddz2ZWCoym1M70/edit?usp=sharing)
+* **[Project Meeting Slides](https://docs.google.com/presentation/d/1_5l7nr3f34bl-zSfqBtAuV4228g4Oddz2ZWCoym1M70/edit?usp=sharing)**
 * **[Pomodoro Timer](https://github.com/Splode/pomotroid)**
 * **[Teicóg Mascot Gallery](https://teicsoft.ie/pages/media/Mascot.html)**
 * **[Scrum 1 Pager](https://www.thescrummaster.co.uk/the-simple-guide-to-scrum-1-pager/)**
