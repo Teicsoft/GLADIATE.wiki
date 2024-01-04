@@ -1,0 +1,53 @@
+# Resources
+
+## Development
+### Necessary 
+* **[Godot](https://godotengine.org/download/windows/)** _be sure to download the .NET version with c# support_
+* **[.NET](https://dotnet.microsoft.com/en-us/download)** _this is a dependency, you may have it already, but it's probably a good idea to re-download anyway, as you'll need a recent version_
+
+### Useful
+* **[GitHub Desktop](https://desktop.github.com/)**
+
+### IDEs
+* **[Jetbrains Rider](https://www.jetbrains.com/rider/download/#section=windows)**
+
+### Game Specific resources
+* **[Godot Card Game Framework](https://github.com/db0/godot-card-game-framework/blob/main/deckbuilder-ff-grid.png)**
+
+***
+
+## Tutorials
+
+### Articles
+* **[Godot Docs](https://docs.godotengine.org/en/stable/)**
+* **[First Contributions Github](https://github.com/firstcontributions/first-contributions)**
+
+### Videos
+* **[Video | Using Godot + C# + Visual Studio](https://www.youtube.com/watch?v=Yi1iIM-B7XQ)**
+* **[Your First 2D Game From Zero](https://youtu.be/GwCiGixlqiU)**
+* **[Godot in 100 Seconds](https://www.youtube.com/watch?v=QKgTZWbwD1U)**
+
+***
+
+## Art
+* **[Palette List](https://lospec.com/palette-list)**
+
+### Videos
+* **[How to draw Gorgeous Game Assets](https://www.youtube.com/watch?v=rS-ugTfIoGw)**
+* **[How to make 2D game art! Simple assets, even if you are bad at drawing](https://www.youtube.com/watch?v=bKgi6WcXtCY)**
+* **[How to make 2D game Animations in Unity](https://www.youtube.com/watch?v=EmbA-AitPow)**
+
+***
+
+## Music
+* **[Open Source Music](http://ccmixter.org/)**
+
+***
+
+## Misc
+* **[Pomodoro Timer](https://github.com/Splode/pomotroid)**
+* **[Teicóg Mascot Gallery](https://teicsoft.ie/pages/media/Mascot.html)**
+* **[Scrum 1 Pager](https://www.thescrummaster.co.uk/the-simple-guide-to-scrum-1-pager/)**
+
+***
+* **[]()**
