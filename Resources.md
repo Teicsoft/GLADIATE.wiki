@@ -28,6 +28,7 @@
 * **[Your First 2D Game From Zero](https://youtu.be/GwCiGixlqiU)**
 * **[Godot in 100 Seconds](https://www.youtube.com/watch?v=QKgTZWbwD1U)**
 * **[All 219 Godot Nodes Explained](https://www.youtube.com/watch?v=tO2gthp45MA)**
+* **[Introduction to Shaders in Godot](https://www.youtube.com/watch?v=nyFzPaWAzeQ)**
 
 ***
 
