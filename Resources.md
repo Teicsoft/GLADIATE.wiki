@@ -9,6 +9,7 @@
 * **[GitHub Desktop](https://desktop.github.com/)**
 
 ### IDEs
+* **[VS Code](https://code.visualstudio.com/Download)**
 * **[Jetbrains Rider](https://www.jetbrains.com/rider/download/#section=windows)**
 
 ### Game Specific resources
