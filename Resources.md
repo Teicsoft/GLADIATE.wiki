@@ -34,6 +34,7 @@
 
 ## Art
 * **[Palette List](https://lospec.com/palette-list)**
+* **[Colour palette used in card template] (https://lospec.com/palette-list/resurrect-64)**
 
 ### Videos
 * **[How to draw Gorgeous Game Assets](https://www.youtube.com/watch?v=rS-ugTfIoGw)**
