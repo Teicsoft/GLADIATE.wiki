@@ -22,3 +22,19 @@
 | | | [Sinéad](https://github.com/VonJellybean) | | | 
 
 ***
+
+## Dates
+
+This is a one month project development project, January 2023. 
+
+| | | Start | End | Notes |
+|----------|----------|----------|----------|----------|
+| Project Planning Meeting | | 28th Dec | | project vision |  
+| | | | | |
+| Sprint 1: | | 1st Jan | 5th Jan | research and experimentation |   
+| Sprint 2: | | 6th Jan | 12th Jan | development begins |
+| Sprint 3: | | 13th Jan | 19th Jan | |
+| Sprint 4: | | 20th Jan | 26th Jan | |
+| Sprint 5: | | 27th Jan | 31st Jan | end of development |
+| | | | | |
+| Sprint X: | | Feb 1st | | maintenance and publishing |
