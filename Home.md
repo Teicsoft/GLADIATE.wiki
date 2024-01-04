@@ -1,4 +1,7 @@
-### Teams
+## Pages
+* **[Resources](https://github.com/Teicsoft/SpectacleCardGame/wiki/Resources)**
+
+## Teams
 
 | Team | | [Deck Builders](https://github.com/Teicsoft/SpectacleCardGame/wiki/Team-1-%7C-Deck-Builders) | [Tournament Prose](https://github.com/Teicsoft/SpectacleCardGame/wiki/Team-2-%7C-Tournament-Prose) | [Bread and Butter](https://github.com/Teicsoft/SpectacleCardGame/wiki/Team-3-%7C-Bread-and-Butter) |
 |----------|----------|----------|----------|----------|
