@@ -2,7 +2,7 @@
 
 ## Development
 ### Necessary 
-* **[Godot](https://godotengine.org/download/windows/)** _be sure to download the .NET version with c# support_
+* **[Godot](https://godotengine.org/download/windows/)** _be sure to download the .NET version with c# support (ver 4.2.1)_
 * **[.NET](https://dotnet.microsoft.com/en-us/download)** _this is a dependency, you may have it already, but it's probably a good idea to re-download anyway, as you'll need a recent version_
 
 ### Useful
