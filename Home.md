@@ -1,6 +1,8 @@
 ## Pages
-* **[Resources](https://github.com/Teicsoft/SpectacleCardGame/wiki/Resources)**
+
 * **[Writing](https://github.com/Teicsoft/SpectacleCardGame/wiki/Writing)**
+* **[Resources](https://github.com/Teicsoft/SpectacleCardGame/wiki/Resources)**
+
 ***
 
 ## Teams
