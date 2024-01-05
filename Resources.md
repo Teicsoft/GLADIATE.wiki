@@ -34,6 +34,7 @@
 ***
 
 ## Art
+* **[Aseprite (pixel art software) is free if you build from source](https://github.com/aseprite/aseprite)**
 * **[Palette List](https://lospec.com/palette-list)**
 * **[Colour palette used in card template](https://lospec.com/palette-list/resurrect-64)**
 
