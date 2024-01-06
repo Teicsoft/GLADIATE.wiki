@@ -1,5 +1,8 @@
 # Workflows
 
+## Table of Contents
+* [Github Contributions](https://github.com/Teicsoft/SpectacleCardGame/wiki/Workflows#github-contributions)
+
 ## Github Contributions
 
 How to change/add items to the main branch on Github
