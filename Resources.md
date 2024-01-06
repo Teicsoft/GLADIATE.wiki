@@ -10,10 +10,12 @@
 
 ***
 
-<details open>
-  <summary>Development</summary>
+<details open><summary>
 
 ## Development
+
+</summary>
+
 ### Necessary 
 * [Godot](https://godotengine.org/download/windows/) _be sure to download the .NET version with c# support (ver 4.2.1)_
 * [.NET](https://dotnet.microsoft.com/en-us/download) _this is a dependency, you may have it already, but it's probably a good idea to re-download anyway, as you'll need a recent version_
@@ -33,11 +35,12 @@
 
 ***
 
-<details>
-  <summary>Tutorials</summary>
-
+<details><summary>
 
 ## Tutorials
+
+</summary>
+
 
 ### Articles
 * [Godot Docs](https://docs.godotengine.org/en/stable/)
@@ -59,11 +62,12 @@
 
 ***
 
-<details>
-  <summary>Art</summary>
-
+<details><summary>
 
 ## Art
+
+</summary>
+
 * [Aseprite (pixel art software) is free if you build from source](https://github.com/aseprite/aseprite)
 * [Palette List](https://lospec.com/palette-list)
 * [Colour palette used in card template](https://lospec.com/palette-list/resurrect-64)
@@ -74,30 +78,30 @@
 * [How to make 2D game Animations in Unity](https://www.youtube.com/watch?v=EmbA-AitPow)
 * [Three ASEPRITE extensions you must have](https://www.youtube.com/watch?v=1M3niV7jooU)
 
-
 </details>
 
 ***
 
-<details>
-  <summary>Music</summary>
-
+<details><summary>
 
 ## Music
+
+</summary>
+
 * [Open Source Music](http://ccmixter.org/)
 * [Good Free DAW](https://www.reaper.fm/)
 * [Public Domain Audio (<= 1928)](https://archive.org/search?query=mediatype%3A%28audio%29+AND+date%3A%5B1860-01-01+TO+1928-12-31%5D&sort=-date)
-
+* [FL Studio](https://www.image-line.com/)
 
 </details>
 
 ***
 
-<details>
-  <summary>Project Docs</summary>
-
+<details><summary>
 
 ## Project Docs
+
+</summary>
 
 ### Meeting
 * [Project Meeting Slides](https://docs.google.com/presentation/d/1_5l7nr3f34bl-zSfqBtAuV4228g4Oddz2ZWCoym1M70/edit?usp=sharing)
@@ -112,16 +116,16 @@
 * [Initial Concepts](https://github.com/Teicsoft/SpectacleCardGame/wiki/Initial-Concepts)
 * [Quality and Testing Plan](https://docs.google.com/document/d/1GE470pLKxML9LJeER1u_Rnpt3d749HhO1Pkj458eRGg/edit?usp=sharing)
 
-
 </details>
 
 ***
 
-<details>
-  <summary>Misc</summary>
-
+<details><summary>
 
 ## Misc
+
+</summary>
+
 * [Pomodoro Timer](https://github.com/Splode/pomotroid)
 * [Teicóg Mascot Gallery](https://teicsoft.ie/pages/media/Mascot.html)
 * [Scrum 1 Pager](https://www.thescrummaster.co.uk/the-simple-guide-to-scrum-1-pager/)
