@@ -2,7 +2,7 @@
 
 This is a boiled down version of my initial concepts for the game. Your ideas have probably already gone in a different direction, which is great. Feel free to take any parts you find useful, and discard what you don't!
 
-<details open>
+<details>
 <summary> 
 
 ## Initial concepts
