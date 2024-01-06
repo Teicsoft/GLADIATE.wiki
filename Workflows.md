@@ -3,10 +3,13 @@
 ## Table of Contents
 * [Github Contributions](https://github.com/Teicsoft/SpectacleCardGame/wiki/Workflows#github-contributions)
 
+***
 
-<details><summary><b>Github Contributions</b></summary>
+<details><summary>
 
 ## Github Contributions
+
+</summary>
 
 How to change/add items to the main branch on Github
 ![gitArtboard 1](https://github.com/Teicsoft/SpectacleCardGame/assets/58735873/ac81dea8-3cbe-45d8-9053-363481923a8f)
