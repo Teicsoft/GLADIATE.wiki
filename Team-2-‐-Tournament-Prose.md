@@ -75,3 +75,4 @@ Could influence card design? Roman pillar borders etc. Draped banners. Attendant
 * Look Ma, No Hands!
 * Blindfold
 * Play Possum
+* Redemption Arc
