@@ -1,6 +1,9 @@
 Scrum Master:
 Z
 
+<details>
+<summary><b>Early Narrative Ideas</b></summary>
+
 ## Early Narrative Ideas
 
 ### SETTING:
@@ -76,3 +79,7 @@ Could influence card design? Roman pillar borders etc. Draped banners. Attendant
 * Blindfold
 * Play Possum
 * Redemption Arc
+
+</details>
+
+***
