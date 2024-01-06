@@ -2,7 +2,7 @@
 
 ## Table of Contents
 * [Github Contributions](https://github.com/Teicsoft/SpectacleCardGame/wiki/Workflows#github-contributions)
-* [Quality and Testing](https://github.com/Teicsoft/SpectacleCardGame/wiki/Workflows/_edit#quality-and-testing)
+* [Quality and Testing](https://github.com/Teicsoft/SpectacleCardGame/wiki/Workflows/#quality-and-testing)
 
 ***
 
