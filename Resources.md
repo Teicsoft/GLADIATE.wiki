@@ -32,6 +32,7 @@
 * **[Godot Docs](https://docs.godotengine.org/en/stable/)**
 * **[First Contributions Github](https://github.com/firstcontributions/first-contributions)**
 * **[W3 Schools C#](https://www.w3schools.com/cs/index.php)**
+* **[Unit Testing in Godot](https://docs.godotengine.org/en/stable/contributing/development/core_and_modules/unit_testing.html)**
 
 ### Videos
 * **[Video | Using Godot + C# + Visual Studio](https://www.youtube.com/watch?v=Yi1iIM-B7XQ)**
@@ -51,6 +52,7 @@
 * **[How to draw Gorgeous Game Assets](https://www.youtube.com/watch?v=rS-ugTfIoGw)**
 * **[How to make 2D game art! Simple assets, even if you are bad at drawing](https://www.youtube.com/watch?v=bKgi6WcXtCY)**
 * **[How to make 2D game Animations in Unity](https://www.youtube.com/watch?v=EmbA-AitPow)**
+* **[Three ASEPRITE extensions you must have](https://www.youtube.com/watch?v=1M3niV7jooU)**
 
 ***
 
