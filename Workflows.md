@@ -3,6 +3,9 @@
 ## Table of Contents
 * [Github Contributions](https://github.com/Teicsoft/SpectacleCardGame/wiki/Workflows#github-contributions)
 
+
+<details><summary><b>Github Contributions</b></summary>
+
 ## Github Contributions
 
 How to change/add items to the main branch on Github
@@ -14,3 +17,5 @@ How to change/add items to the main branch on Github
 4. When conflicts are cleared, make a pull request, explaining your changes. Post in discord that you are waiting for review. 
 5. When your pull request is reviewed, check that there are no new conflicts since you posted your pull request. If nothing new, complete merge. 
 6. Ensure main branch runs after merge, close your branch and pull request, then open a new branch for your next feature and repeat above.
+
+</summary></details>
