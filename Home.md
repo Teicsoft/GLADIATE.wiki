@@ -1,3 +1,5 @@
+![blue](https://github.com/Teicsoft/SpectacleCardGame/assets/58735873/1e74776e-b459-4a5b-bf14-fc740a308694)
+
 ## Pages
 
 * **[Writing](https://github.com/Teicsoft/SpectacleCardGame/wiki/Writing)**
