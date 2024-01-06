@@ -16,62 +16,62 @@ Could influence card design? Roman pillar borders etc. Draped banners. Attendant
 
 ### POTENTIAL CARD NAMES:
 
-Play to the Crowd
-Spotlight
-Gladiate
-Heel Turn
-Take A Free Shot
-Cartwheel
-Gratuitous Backflip
-Handspring
-Dervish
-Shout Your Move Name
-Vogue
-Vexing Grin
-Reveal Demonic Heritage
-Swear Vengeance
-Soliloquy
-Just Cause
-Ting!
-Showoff
-Calling Card
-Shotcaller
-Theme Music
-Dramatic Pause
-Crying
-Double Down
-Steely Glare
-Come At Me
-Inspiring Speech
-Read Poetry
-Incomprehensible Muttering
-Come Closer....
-Scotch Mist
-Impromptu Musical Number
-Dramatic Tattoo Reveal
-Exposition
-Flashback
-Ides of March
-Heroic Sacrifice
-Nothing Personal
-All Out
-Desperate Struggle
-Beseech The Gods
-Mental Math
-Inner Beast
-Animal Companion
-Time To Choose
-Ominous Choir Swell
-Improvise
-Renounce Japanese Citizenship
-Are You Not Entertained
-Previously Unrevealed Grappling Hook
-Recurring Motif
-Leave Them Speechless
-Strike A Pose
-Incite Riot
-Get Political
-Leave It To Chance
-Look Ma, No Hands!
-Blindfold
-Play Possum
+* Play to the Crowd
+* Spotlight
+* Gladiate
+* Heel Turn
+* Take A Free Shot
+* Cartwheel
+* Gratuitous Backflip
+* Handspring
+* Dervish
+* Shout Your Move Name
+* Vogue
+* Vexing Grin
+* Reveal Demonic Heritage
+* Swear Vengeance
+* Soliloquy
+* Just Cause
+* Ting!
+* Showoff
+* Calling Card
+* Shotcaller
+* Theme Music
+* Dramatic Pause
+* Crying
+* Double Down
+* Steely Glare
+* Come At Me
+* Inspiring Speech
+* Read Poetry
+* Incomprehensible Muttering
+* Come Closer....
+* Scotch Mist
+* Impromptu Musical Number
+* Dramatic Tattoo Reveal
+* Exposition
+* Flashback
+* Ides of March
+* Heroic Sacrifice
+* Nothing Personal
+* All Out
+* Desperate Struggle
+* Beseech The Gods
+* Mental Math
+* Inner Beast
+* Animal Companion
+* Time To Choose
+* Ominous Choir Swell
+* Improvise
+* Renounce Japanese Citizenship
+* Are You Not Entertained
+* Previously Unrevealed Grappling Hook
+* Recurring Motif
+* Leave Them Speechless
+* Strike A Pose
+* Incite Riot
+* Get Political
+* Leave It To Chance
+* Look Ma, No Hands!
+* Blindfold
+* Play Possum
