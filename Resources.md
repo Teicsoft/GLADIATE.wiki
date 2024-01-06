@@ -10,7 +10,7 @@
 
 ***
 
-<details>
+<details open>
   <summary>Development</summary>
 
 ## Development
