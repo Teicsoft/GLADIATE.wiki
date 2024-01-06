@@ -1,10 +1,12 @@
 Scrum Master:
 Z
 
-<details>
-<summary><b>Early Narrative Ideas</b></summary>
+<details open><summary>
 
 ## Early Narrative Ideas
+
+</summary>
+
 
 ### SETTING:
 
