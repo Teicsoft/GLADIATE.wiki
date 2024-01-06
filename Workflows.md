@@ -89,7 +89,7 @@ With testing features and whole system checks, extra areas of checking include E
 #### Bug Bashes: 
 * This is a group activity where in a time box, all parties use the system as intended. This can highlight issues across multiple devices and different actions. 
 
-This boils down to a closed beta with the developers as the play community.
+* This boils down to a closed beta with the developers as the play community.
 
 </details>
 
