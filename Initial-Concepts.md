@@ -2,10 +2,12 @@
 
 This is a boiled down version of my initial concepts for the game. Your ideas have probably already gone in a different direction, which is great. Feel free to take any parts you find useful, and discard what you don't!
 
+<details open>
+<summary> 
 
 ## Initial concepts
 
-
+</summary>
 
 * Core Concept:
     * Limited deck size (10-15 cards), balance draft and deck building
@@ -73,10 +75,17 @@ This is a boiled down version of my initial concepts for the game. Your ideas ha
         * Trap based set with hidden blockers
         * A strength set based on high power, but increased stumble chance. 
 
+</summary>
+</details>
+
+***
+
+<details>
+<summary> 
 
 ## Challenges and Considerations
 
-
+</summary>
 
 * Balancing Power and Economy: 
     * Will be difficult to balance in such a way that brute force is possible but not rewarding, to allow for self scaling difficulty but encourage "risk/reward" playstyle.
@@ -93,3 +102,5 @@ This is a boiled down version of my initial concepts for the game. Your ideas ha
     * Need to find areas to include storytelling/lore
     * tooltips on cards
     * conversations outside of battle
+
+</details>
