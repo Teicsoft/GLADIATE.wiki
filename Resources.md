@@ -8,6 +8,10 @@
 * [Meetings/Project](https://github.com/Teicsoft/SpectacleCardGame/wiki/Resources#meetings--project-docs)
 * [Misc](https://github.com/Teicsoft/SpectacleCardGame/wiki/Resources#misc)
 
+***
+
+<details>
+  <summary>Development</summary>
 
 ## Development
 ### Necessary 
@@ -24,7 +28,14 @@
 ### Game Specific resources
 * [Godot Card Game Framework](https://github.com/db0/godot-card-game-framework/blob/main/deckbuilder-ff-grid.png)
 
+
+</details>
+
 ***
+
+<details>
+  <summary>Tutorials</summary>
+
 
 ## Tutorials
 
@@ -43,7 +54,14 @@
 * [Creating a simple but full game loop](https://www.youtube.com/watch?v=_hkSCSvk4_4)
 * [Setting up basic JRPG-like dialogues](https://www.youtube.com/watch?v=L-OaaiJk22w)
 
+
+</details>
+
 ***
+
+<details>
+  <summary>Art</summary>
+
 
 ## Art
 * [Aseprite (pixel art software) is free if you build from source](https://github.com/aseprite/aseprite)
@@ -56,14 +74,28 @@
 * [How to make 2D game Animations in Unity](https://www.youtube.com/watch?v=EmbA-AitPow)
 * [Three ASEPRITE extensions you must have](https://www.youtube.com/watch?v=1M3niV7jooU)
 
+
+</details>
+
 ***
+
+<details>
+  <summary>Music</summary>
+
 
 ## Music
 * [Open Source Music](http://ccmixter.org/)
 * [Good Free DAW](https://www.reaper.fm/)
 * [Public Domain Audio (<= 1928)](https://archive.org/search?query=mediatype%3A%28audio%29+AND+date%3A%5B1860-01-01+TO+1928-12-31%5D&sort=-date)
 
+
+</details>
+
 ***
+
+<details>
+  <summary>Project Docs</summary>
+
 
 ## Project Docs
 
@@ -80,7 +112,14 @@
 * [Initial Concepts](https://github.com/Teicsoft/SpectacleCardGame/wiki/Initial-Concepts)
 * [Quality and Testing Plan](https://docs.google.com/document/d/1GE470pLKxML9LJeER1u_Rnpt3d749HhO1Pkj458eRGg/edit?usp=sharing)
 
+
+</details>
+
 ***
+
+<details>
+  <summary>Misc</summary>
+
 
 ## Misc
 * [Pomodoro Timer](https://github.com/Splode/pomotroid)
