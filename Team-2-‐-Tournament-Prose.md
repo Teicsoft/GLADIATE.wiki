@@ -18,8 +18,17 @@ They kept building colliseums and didn't stop. There's no other type of building
 
 Could influence card design? Roman pillar borders etc. Draped banners. Attendants with those gladiator helmets on that look like a colander face. Machine that feeds you grapes. There are sentient lizards for some reason. Neon laurel wreaths. Mars has subjugated the other gods and you're helping overthrow him? Sanguine viaducts support the blood emperor?
 
+</details>
 
-### POTENTIAL CARD NAMES:
+***
+
+<details ><summary>
+
+## Potential Card Names:
+
+</summary>
+
+
 
 * Play to the Crowd
 * Spotlight
