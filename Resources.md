@@ -63,10 +63,20 @@
 
 ***
 
-## Meetings / Project Docs
+## Project Docs
+
+### Meeting
 * **[Project Meeting Slides](https://docs.google.com/presentation/d/1_5l7nr3f34bl-zSfqBtAuV4228g4Oddz2ZWCoym1M70/edit?usp=sharing)**
 * **[Project Meeting Notes](https://docs.google.com/document/d/1UmBiAXguAcd6Q_rXr1Ded5aCSllq4rBncHrW7eVTHZo/edit#heading=h.hhevn0icya3z)**
+* **[Sprint 2 Planning Meeting](https://docs.google.com/document/d/1oZvegUW154WXxg8oMKsACX6B8p-05pS8HXE9ilDpL8o/edit#heading=h.hhevn0icya3z)**
+
+### Licenses
+* **[CC-BY-NC-SA](https://github.com/Gibberlings3/GitHub-Templates/blob/master/License-Templates/CC-BY-NC-SA-4.0/LICENSE-CC-BY-NC-SA-4.0.md)**
+* **[MIT](https://choosealicense.com/licenses/mit/)**
+
+### Misc
 * **[Initial Concepts](https://github.com/Teicsoft/SpectacleCardGame/wiki/Initial-Concepts)**
+* **[Quality and Testing Plan](https://docs.google.com/document/d/1GE470pLKxML9LJeER1u_Rnpt3d749HhO1Pkj458eRGg/edit?usp=sharing)**
 
 ***
 
