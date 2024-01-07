@@ -90,6 +90,8 @@ Could influence card design? Roman pillar borders etc. Draped banners. Attendant
 * Blindfold
 * Play Possum
 * Redemption Arc
+* Sick Semper Tyrannis
+* Et Too Brutal
 
 </details>
 
