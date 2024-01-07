@@ -130,7 +130,7 @@ That said there may be assets we do not want available to the web as a whole, bu
 * [Open Source: ](https://github.com/Teicsoft/SpectacleCardGame) 
 * [Closed Source: ](https://github.com/Teicsoft/SpectacleCardGame-ClosedAssets) _(If you are not a member of the team this link won't work, sorry!)_
 
-### How does this work
+### Before uploading an asset, read this. 
 
 **The Public Repository must be fully compilable at all times!**
 
@@ -145,11 +145,49 @@ No file should exist in private, without a placeholder in public.
 * The replacement should be appropriate to the games theme. An image shouldn't be replaced with a white box for example.
 * Placeholders should be our files, or be files we have the right to use commercially. Don't use google images and nab the first result. 
 
+### How does this work for Asset Creators. 
+
+This will by it's nature mean git is a bit more complicated to use. You'll need to manage two repositories. 
+_I'll put example images in from git-hub desktop in drop downs for reference_
+
+
+#### Cloning both repositories. 
+
+
+<details><summary>
+
+1. Clone the public repository 
+
+</summary>
+
+![image](https://github.com/Teicsoft/SpectacleCardGame/assets/58735873/edeff3ca-6730-4094-a4e6-5080163f7f2c)
+![image](https://github.com/Teicsoft/SpectacleCardGame/assets/58735873/978fdfa4-c0a2-41d2-ad2a-a8963fdde799)
+![image](https://github.com/Teicsoft/SpectacleCardGame/assets/58735873/d00c65e0-b263-4501-96ea-c36ca484ba13)
+
+</details>
+<details><summary>
+
+1. Clone the private repository 
+* Find the local folder on your file system that the public repo is stored on. 
+* Copy
+
+</summary>
+![image](https://github.com/Teicsoft/SpectacleCardGame/assets/58735873/25d93e35-4837-4392-a542-06a7f6922337)
+
+
+</details>
+
+
+
 #### How Dev will work with this system:
 * An asset retrieval method will need to be made. 
 * If private assets are available, they'll be used first. We'll fallback to public repo. 
 * Try to never hard code an asset like a texture or audio. 
 
-#### Other considerations
+#### Other considerations:
+* The main branch of the public repo is protected from direct merge. 
+* This is not the case for the private repo. 
+* Make sure to still use branches and be careful to include others updates whenever you merge to main. 
+
 
 </details>
