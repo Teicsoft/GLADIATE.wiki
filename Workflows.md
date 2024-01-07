@@ -138,7 +138,7 @@ This will be difficult to manage with files that may or may not be missing. Publ
 If you are adding a file to the private repository, it is your job to make an equivalent "stub" in the public repo. 
 No file should exist in private, without a placeholder in public. 
 
-** Assets without placeholders will not be used in the game **
+**Assets without placeholders will not be used in the game**
 
 #### Some rules for asset file creation:
 * File names must be the same
