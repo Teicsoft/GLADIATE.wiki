@@ -180,11 +180,20 @@ _I'll put example images in from git-hub desktop in drop downs for reference_
 ![image](https://github.com/Teicsoft/SpectacleCardGame/assets/58735873/989c6fff-96f3-4dec-a0bc-6e0d38c5fb15)
 ![image](https://github.com/Teicsoft/SpectacleCardGame/assets/58735873/841dfd98-733c-49e9-b693-4871b77627cb)
 
+</details>
+<details><summary>
 
+3. Adding an asset.
 
+</summary>
+
+* Make a branch of both repositories. 
+* Add a file to the appropriate folder of the private repo
+* Add a stub file to the appropriate folder of the public repo
+* commit and push both repositories
+* create a pull request into main for both repositories. 
 
 </details>
-
 
 
 ### How Dev will work with this system:
@@ -196,7 +205,7 @@ _I'll put example images in from git-hub desktop in drop downs for reference_
 ### Other considerations:
 * The main branch of the public repo is protected from direct merge. 
 * This is not the case for the private repo. 
-* Make sure to still use branches and be careful to include others updates whenever you merge to main. 
-
+* Make sure to still use the same best practices and use pull requests and branches whenever you are merging to main. 
+* Two repositories means we will need to be diligent to keep them in sync. 
 
 </details>
