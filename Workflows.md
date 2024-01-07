@@ -167,24 +167,33 @@ _I'll put example images in from git-hub desktop in drop downs for reference_
 </details>
 <details><summary>
 
-1. Clone the private repository 
-* Find the local folder on your file system that the public repo is stored on. 
-* Copy
+2. Clone the private repository 
 
 </summary>
+
+
+* Find the local folder on your file system that the public repo is stored on. 
+* Clone the private repository into the folder assets\_closed_source_assets of the public repository. 
+
 ![image](https://github.com/Teicsoft/SpectacleCardGame/assets/58735873/25d93e35-4837-4392-a542-06a7f6922337)
+![image](https://github.com/Teicsoft/SpectacleCardGame/assets/58735873/2c28d640-6707-4bfe-b748-824080f1a0c7)
+![image](https://github.com/Teicsoft/SpectacleCardGame/assets/58735873/989c6fff-96f3-4dec-a0bc-6e0d38c5fb15)
+![image](https://github.com/Teicsoft/SpectacleCardGame/assets/58735873/841dfd98-733c-49e9-b693-4871b77627cb)
+
+
 
 
 </details>
 
 
 
-#### How Dev will work with this system:
+### How Dev will work with this system:
+* Developers need to do everything Asset Creators do to clone the repositories. 
 * An asset retrieval method will need to be made. 
 * If private assets are available, they'll be used first. We'll fallback to public repo. 
 * Try to never hard code an asset like a texture or audio. 
 
-#### Other considerations:
+### Other considerations:
 * The main branch of the public repo is protected from direct merge. 
 * This is not the case for the private repo. 
 * Make sure to still use branches and be careful to include others updates whenever you merge to main. 
