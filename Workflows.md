@@ -189,7 +189,7 @@ _I'll put example images in from git-hub desktop in drop downs for reference_
 
 * Make a branch of both repositories. 
 * Add a file to the appropriate folder of the private repo
-* Add a stub file to the appropriate folder of the public repo
+* Add a stub file to the equivalent folder within the assets folder of the public repo
 * commit and push both repositories
 * create a pull request into main for both repositories. 
 
