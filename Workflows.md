@@ -107,7 +107,49 @@ With testing features and whole system checks, extra areas of checking include E
 
 * For problems found on the master branch label them as  “Bugs”. For Bugs, a card should be created in GitHub with details and a @All message will be added to the general channel in Discord.
 
+</details>
 
 </details>
+
+***
+
+<details><summary>
+
+## Open Source / Closed Source
+
+</Summary>
+
+### This game is open source
+The main repository is 100% open to the world, and anything added there will be visible to anyone who wants to look. Your current/future employer, your mother and even complete strangers. Keep that in mind as you work on this project. We are a group of friends working together, but this is a loosely professional environment.
+
+With our open-source nature, you can use this as an item on your portfolio, and as proof of work well done. Of course that also means we are a bit open to plagiarism and being scraped. We are in the process of deciding on our license, which will set out fair rules for use of our software. This is about as secure as the open side of our project can realistically be. 
+
+That said there may be assets we do not want available to the web as a whole, but do want to make publicly accessible. For these, we will adopt a two repo system. 
+
+#### Repositories:
+* [Open Source: ](https://github.com/Teicsoft/SpectacleCardGame) 
+* [Closed Source: ](https://github.com/Teicsoft/SpectacleCardGame-ClosedAssets) _(If you are not a member of the team this link won't work, sorry!)_
+
+### How does this work
+
+**The Public Repository must be fully compilable at all times!**
+
+This will be difficult to manage with files that may or may not be missing. Public cannot be dependent on private to run. 
+If you are adding a file to the private repository, it is your job to make an equivalent "stub" in the public repo. 
+No file should exist in private, without a placeholder in public. 
+
+#### Some rules for asset file creation:
+* File names must be the same
+* Folder Structure must match between assets folder in public repo, and the private repo. 
+* General file structure should be the same, it should have the same file type, image dimensions, etc. 
+* The replacement should be appropriate to the games theme. An image shouldn't be replaced with a white box for example.
+* Placeholders should be our files, or be files we have the right to use commercially. Don't use google images and nab the first result. 
+
+#### How Dev will work with this system:
+* An asset retrieval method will need to be made. 
+* If private assets are available, they'll be used first. We'll fallback to public repo. 
+* Try to never hard code an asset like a texture or audio. 
+
+#### Other considerations
 
 </details>
