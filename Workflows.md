@@ -124,7 +124,7 @@ The main repository is 100% open to the world, and anything added there will be 
 
 With our open-source nature, you can use this as an item on your portfolio, and as proof of work well done. Of course that also means we are a bit open to plagiarism and being scraped. We are in the process of deciding on our license, which will set out fair rules for use of our software. This is about as secure as the open side of our project can realistically be. 
 
-That said there may be assets we do not want available to the web as a whole, but do want to make publicly accessible. For these, we will adopt a two repo system. 
+That said there may be assets we do not want available to the web as a whole, but do want to make use of in the final distribution of our game. For these, we will adopt a two repository system. 
 
 #### Repositories:
 * [Open Source: ](https://github.com/Teicsoft/SpectacleCardGame) 
