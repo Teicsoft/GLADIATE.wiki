@@ -64,3 +64,15 @@ Can't touch this | Block | Block | Block | - | - | - | 20 | Ends turn |
 
 </summary>
 </details>
+
+## Core Gameplay Loop Flowchart
+
+
+<summary>
+
+![Untitled Diagram drawio](https://github.com/Teicsoft/SpectacleCardGame/assets/4244864/88cc63f6-93ea-48b9-99e8-c3324b097c6f)
+
+A flowchart of the main gameplay loop
+
+</summary>
+</details>
