@@ -14,9 +14,19 @@ Spectacle fighting = gladitorial combat = colliseum = Rome???
 
 Romecore aesthetic. Togamaxxing. Winepilled. In my viaduct, flourishing. Dual wielding goblets. Making Caligula look like teens sneaking off to vape. Hitting the vomitorium for the 3rd time today. Putting anti-Goth decals on my chariot.
 
-They kept building colliseums and didn't stop. There's no other type of building now. They bleed into each other. Society has forgotten how to do anything else but stage and watch bloodsport. People sit down and they don't leave. Half the seats are full of skeletons. Every victory leads to another arena. What's at the heart of this? Is there any way out?
+They kept building colliseums and didn't stop. There's no other type of building now. They bleed into each other. Society has forgotten how to do anything else but stage and watch bloodsport. People sit down and they don't leave. Half the seats are full of skeletons. Every victory leads to another arena. What's at the heart of this? Is there any way out? The Arenacropolis (Aren_e_cropolis?).
 
 Could influence card design? Roman pillar borders etc. Draped banners. Attendants with those gladiator helmets on that look like a colander face. Machine that feeds you grapes. There are sentient lizards for some reason. Neon laurel wreaths. Mars has subjugated the other gods and you're helping overthrow him? Sanguine viaducts support the blood emperor?
+
+### LOCKING IN TONE
+
+We have a stupid premise, it's clearly only there to support the game mechanics. But taking an obviously stupid premise and treating it seriously is a good recipe for comedy. A dystopian future where society revolves entirely around bloodsport, based on Ancient Rome for no good reason. The main rule is the rule of cool: if it feels impressive, then throw it in, even if (or _especially_ if) it doesn't make any practical sense. The secondary rule is if it's funny, throw it in (as long as it fits the setting and doesn't break rule 1).
+
+Jokes are funnier when they are not explained. Therefore, we shouldn't feel the need to justify any of the weird and stupid shit we throw in. Since we are in some sort of future/alt history Rome, we are not concerned with being in any way historically accurate - we just want the vibes and aesthetic of the popular conception of Rome as a core structure to throw cool/funny shit onto. We can borrow concepts from other civs and cultures, implying (but not directly stating) that this bloodsport civilization has taken over the world. We can also throw in stuff like lizard people and aliens, because why not. As long as it doesn't "overpower" the "Romecore" theme, it's all gravy.
+
+We should avoid anything that brings the mood down or that can't easily be made funny. For example, though slavery was part of the real-world Roman Empire, the tone of the game does not benefit at all from including it. Even if we made it clear we view it as a bad thing, it would still be a bummer if it existed in-game. This would cause players to think of real slavery and get sad, which would impair their ability to rack up combos. Leave it out. This doesn't mean the game can't mention anything "political", just that it needs to be sufficiently cool and stupid while doing so. 
+
+In a similar vein, gore should either be very abstract (sprays red particle effects) or extremely over-the-top cartoony (several ribcages flying out of someone even when they don't actually die).
 
 </details>
 
@@ -92,6 +102,8 @@ Could influence card design? Roman pillar borders etc. Draped banners. Attendant
 * Redemption Arc
 * Sick Semper Tyrannis
 * Et Too Brutal
+* Gore'um Ipsum
+* Marketing Deal
 
 </details>
 
