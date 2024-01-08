@@ -14,7 +14,7 @@ Spectacle fighting = gladitorial combat = colliseum = Rome???
 
 Romecore aesthetic. Togamaxxing. Winepilled. In my viaduct, flourishing. Dual wielding goblets. Making Caligula look like teens sneaking off to vape. Hitting the vomitorium for the 3rd time today. Putting anti-Goth decals on my chariot.
 
-They kept building colliseums and didn't stop. There's no other type of building now. They bleed into each other. Society has forgotten how to do anything else but stage and watch bloodsport. People sit down and they don't leave. Half the seats are full of skeletons. Every victory leads to another arena. What's at the heart of this? Is there any way out? The Arenacropolis (Aren_e_cropolis?).
+They kept building colliseums and didn't stop. There's no other type of building now. They bleed into each other. Society has forgotten how to do anything else but stage and watch bloodsport. People sit down and they don't leave. Half the seats are full of skeletons. Every victory leads to another arena. What's at the heart of this? Is there any way out? The Arenacropolis (Aren _e_ cropolis?).
 
 Could influence card design? Roman pillar borders etc. Draped banners. Attendants with those gladiator helmets on that look like a colander face. Machine that feeds you grapes. There are sentient lizards for some reason. Neon laurel wreaths. Mars has subjugated the other gods and you're helping overthrow him? Sanguine viaducts support the blood emperor?
 
@@ -29,6 +29,28 @@ We should avoid anything that brings the mood down or that can't easily be made 
 In a similar vein, gore should either be very abstract (sprays red particle effects) or extremely over-the-top cartoony (several ribcages flying out of someone even when they don't actually die).
 
 </details>
+
+***
+
+<details ><summary>
+
+## Character Concepts:
+<br>
+
+### Player Characters
+
+**GAIUS GENERICUS**:
+Standard protagonist, to a fault. Has been on the Heroes Journey so long that the text has started to blur. Perhaps the same madness that lead to the sprawling arena-complexes has also lead to Protagonist Syndrome. He knows he has to overcome adversity and emerge victorious, but he's a little hazy on the details. This leads to him saying stuff like "VICTORY IS MY TRUE PRIZE" and "THE HEART OF A HERO IS THE SWORD OF TRUTH" and "I LOVE ACHIEVING GOALS". This makes him quite popular in the Arenacropolis, where the crowds care little for substance.
+
+If we get to the stage of multiple characters and character-specific cards, he might utilize Fans and Crowd Adoration as resoruces.
+
+### Non-Player Characters
+
+**CYBIGULA**
+
+Caligula, but cyber. Has become the horrible beating techno-heart at the center of the bloodsport nexus. He is made powerful by the intricate and robust systems of vitalducts(through which blood of the fallen flows) and vinoducts(just wine), which pump the substances of hedonistic bloodlust directly into his augmented veins. Perhaps defating him will end this madness?
+
+</summary>
 
 ***
 
