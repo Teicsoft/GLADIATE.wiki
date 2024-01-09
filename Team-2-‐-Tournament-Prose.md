@@ -47,10 +47,12 @@ If we get to the stage of multiple characters and character-specific cards, he m
 ### Non-Player Characters
 
 ****CYBIGULA****
+
 Caligula, but cyber. Has become the horrible beating techno-heart at the center of the bloodsport nexus. He is made powerful by the intricate and robust systems of vitalducts(through which blood of the fallen flows) and vinoducts(just wine), which pump the substances of hedonistic bloodlust directly into his augmented veins. Perhaps defating him will end this madness?
 
 
 ****SENATOR HORSE****
+
 Unlike the vast majority of the powerful elite of the Arenacropolis Senator Horse is not augmented by technology, nor can he speak. He is, in fact, just a horse. Albeit a very handsome horse who has been voted "Best Senator" ten years running.
 
 </summary>
