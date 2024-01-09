@@ -3,11 +3,15 @@ Mechanics for the Card Game element of the game
 <details>
 <summary> 
 
-## List of resources 
+## List of Mechanics 
 </summary>
 
+#Resources
+
 * Your HP: Amount of damage you take before you concede the fight
+
 * Your opponent's HP: The amount of damage your opponent can take before they concede the fight
+
 * Combo meter: number of combos you have played in succession. 
 > * The combo meter increases by one when you successfully land a combo. 
 > * When you land 3 of the same combo in a row, you get an extra 3 combo points added to your meter
@@ -16,7 +20,30 @@ Mechanics for the Card Game element of the game
 
 *SP (Spectacle Points): A point system to represent how ‘enjoyable’ a fight was to watch, used as the primary scoring system. 
 > * Each card will have a number of SP associated with it. 
-> * SP are calculated by adding up the SP on each card in a combo, and multiplying it by the combo meter and adding it to your current score. 
+> * SP are calculated by adding up the SP on each card in a combo, multiplying it by the combo meter and adding it to your current score.
+
+*Block: Number of hits the player can block in the enemy phase
+
+#Game Phases
+*Starting Phase:
+>*Player draws 4 cards to their hand from the deck. Their HP meter is full. They have 0 combo and 0 SP
+
+*Player Phase: This is the time that your character plays their cards.
+>*At the beginning of the turn, you draw a card from the deck.
+>*When a card is played, it goes to the discard pile. 
+>*Player phase ends when they cannot play any more cards or when they choose to.
+>*There is no limit on how many cards to play in a turn, as long as they are in hand and the player has the cost.  
+
+*Enemy Phase: This is the phase where the opponents attack
+*>The opponent's attack 
+
+#Other Mechanics
+
+*Position: Your character and cards can have the following positions: Mid, Upper and Lower 
+>*Upper:
+>*Lower:
+
+*Blocking: Playing a block card increases your block number by the number denoted on the card. During the defend phase, while the block number is greater than 0, it negates 1 hit, and block number decreases by 1. 
 
 </summary>
 </details>
