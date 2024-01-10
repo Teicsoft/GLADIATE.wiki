@@ -22,10 +22,10 @@
 | Scrum Master | | [Emmett](https://github.com/emmettirl) | [Z](https://github.com/L26Z) | [Drew](https://github.com/soma-code) | 
 | | | | | |
 | | | [Dara](https://github.com/DaraMcG92) | [Aidan](https://github.com/cruxlime) | [Cath](https://github.com/Nyan-Cath) | 
-| | | [Nick](https://github.com/NickGMeade) | [Cara](https://github.com/IdeasGirlCara) | Dave | 
+| | | [Nick](https://github.com/NickGMeade) | [Cara](https://github.com/IdeasGirlCara) | [Dave](https://github.com/MagosDave) | 
 | | | [Nena](https://github.com/NenaTheSilent) | [Graham](https://github.com/GrahamMOH) | [Nash](https://github.com/robertnash993) | 
 | | | [Sinéad](https://github.com/VonJellybean) | [Micky](https://github.com/MichealMurph) | [James](https://github.com/jkeane111) | 
-| | | | AJ | | 
+| | | | [AJ](https://github.com/DrEgoFox) | | 
 
 ***
 
