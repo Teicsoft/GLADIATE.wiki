@@ -94,6 +94,8 @@ Brain Cell Killer | Headbutt | Headbutt | Headbutt | - | 10 | - | 20 | Ends turn
 ... And stay there | Throw | Kick | Kick | - | - | - | 20 | Opponent doesn't land on there turn
 Simple Combo | Punch | Punch | Block | - | - | -1 | 10 | Ends turn
 Can't touch this | Block | Block | Block | - | - | - | 20 | Ends turn |
+Ragdoll | Throw | [Attack] | Slam | [Attack] | - | - | 40 | Stuns Enemy |
+Footwork | Trip | Kick | Slam | Kick | - | - | 100 | x4 Damage |
 
 </summary>
 </details>
