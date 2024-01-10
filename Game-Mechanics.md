@@ -59,14 +59,18 @@ Mechanics for the Card Game element of the game
 
 Type of Card | Title | Position | Damage/Heal | Draw/Discard | Spectacle Points | Extra effect |
 -- | -- | -- | -- | -- | -- | --|
-Attack | Punch | Upper | 2 | 1 | 10 | -|
-Attack | Kick | Lower | 5 | -1 | 10 | -|
-Attack | Gladius | Upper | 7 | -1 | 15 | -|
+Attack | Punch | Upper | 2 | 1 | 10 | - |
+Attack | Kick | Lower | 5 | -1 | 10 | - |
+Attack | Gladius | Upper | 7 | -1 | 15 | - |
 Attack | Headbutt | Upper | 10 | 1 | 30 | Deals 2 damage to yourself |
 Attack | Reckless Open | Upper | 10 | -3 +3 | Stuns Enemy |
+Attack | Judo Throw | Upper | 1 | 10 | 3x Damage and SP against Grappled opponent |
+Attack | Grapple | Upper | - | - | 10 | - | Grapples opponent |
+Attack | Gallic Suplex | Upper | 8 | -1 | 35 | Can Only Target Grappled Opponents |
 Modifier | Throw | - | - | - | 10 | Puts enemy in air until the end of turn |
-Modifier | Trip | - | - | - | 10 | Puts enemy in floor until the end of turn |
-Modifier | Slam | - | - | - | 10 | x2 Damage on Prone Enemy |
+Modifier | Trip | - | - | - | 10 | Grounds until the end of turn |
+Modifier | Slam | - | - | - | 10 | x2 Damage on Grounded Enemy |
+Modifier | Kip Up | - | - | - | 15 | Removes Grounded on next attack |
 Block | Upper Block | Upper | - | -1 | 0 | Ends turn |
 Block | Lower Block | Lower | - | -1 | 0 | Ends turn |
 Block | Full Block | Upper/Lower | - | -2 | 0 | Ends turn |
@@ -91,7 +95,7 @@ Title | Card 1 | Card 2 | Card 3 | Card 4 | Effect - Damage | Effect - Draw | Ef
 Pummel | Punch | Punch | - | - | - | 1 | 10 | -
 Machine Gun Kicks | Kick | Kick | Kick | - | - | - | 20 | Combo x 2
 Brain Cell Killer | Headbutt | Headbutt | Headbutt | - | 10 | - | 20 | Ends turn and all block cards discarded
-... And stay there | Throw | Kick | Kick | - | - | - | 20 | Opponent doesn't land on there turn
+... And stay there | Throw | Kick | Kick | - | - | - | 20 | Opponent doesn't land on their turn
 Simple Combo | Punch | Punch | Block | - | - | -1 | 10 | Ends turn
 Can't touch this | Block | Block | Block | - | - | - | 20 | Ends turn |
 Ragdoll | Throw | [Attack] | Slam | [Attack] | - | - | 40 | Stuns Enemy |
