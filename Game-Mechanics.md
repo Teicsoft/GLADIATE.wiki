@@ -65,18 +65,24 @@ Attack | Gladius | Upper | 7 | -1 | 15 | - |
 Attack | Headbutt | Upper | 10 | 1 | 30 | Deals 2 damage to yourself |
 Attack | Reckless Open | Upper | 10 | -3 +3 | Stuns Enemy |
 Attack | Judo Throw | Upper | 1 | 10 | 3x Damage and SP against Grappled opponent |
-Attack | Grapple | Upper | - | - | 10 | - | Grapples opponent |
+Attack | Grapple | Upper | - | - | 10 | Grapples opponent |
 Attack | Gallic Suplex | Upper | 8 | -1 | 35 | Can Only Target Grappled Opponents |
+Attack | Lariat | Upper | 3 | 1 | 20 | Grounds opponent. If target is blocking: Cancelled and target gets 2x damage buff |
+Attack | Flying Cross Body | Upper/Lower | 3 | 15 | Hits up to 3 targets, SP multiplied by targets, damage divided by targets |
+Attack | Dropkick | Upper | 3 | 1 | 25 | Grounds user |
 Modifier | Throw | - | - | - | 10 | Puts enemy in air until the end of turn |
 Modifier | Trip | - | - | - | 10 | Grounds until the end of turn |
 Modifier | Slam | - | - | - | 10 | x2 Damage on Grounded Enemy |
 Modifier | Kip Up | - | - | - | 15 | Removes Grounded on next attack |
+Modifier | Cool Pose | - | 5 | -1 | Heal. Double SP on next combo |
 Block | Upper Block | Upper | - | -1 | 0 | Ends turn |
 Block | Lower Block | Lower | - | -1 | 0 | Ends turn |
 Block | Full Block | Upper/Lower | - | -2 | 0 | Ends turn |
 Draw | Kiss the Ring | - | - | 4 | 0 | - |
 Draw | Blood on the Sand | - | - | 6 | 20 | Deal 5 damage to yourself |
 Draw | Please the Crowd | - | - | - | - | At end of turn: 20 SP + 2 Cards per enemy defeated |
+
+
 
 </summary>
 </details>
