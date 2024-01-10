@@ -61,12 +61,18 @@ Type of Card | Title | Position | Damage/Heal | Draw/Discard | Spectacle Points 
 -- | -- | -- | -- | -- | -- | --|
 Attack | Punch | Upper | 2 | 1 | 10 | -|
 Attack | Kick | Lower | 5 | -1 | 10 | -|
-Block | Upper Block | Upper | - | -1 | 0 | Ends turn |
+Attack | Gladius | Upper | 7 | -1 | 15 | -|
+Attack | Headbutt | Upper | 10 | 1 | 30 | Deals 2 damage to yourself |
+Attack | Reckless Open | Upper | 10 | -3 +3 | Stuns Enemy |
 Modifier | Throw | - | - | - | 10 | Puts enemy in air until the end of turn |
 Modifier | Trip | - | - | - | 10 | Puts enemy in floor until the end of turn |
-Attack | Headbutt | Upper | 10 | 1 | 30 | Deals 2 damage to yourself |
+Modifier | Slam | - | - | - | 10 | x2 Damage on Prone Enemy |
+Block | Upper Block | Upper | - | -1 | 0 | Ends turn |
 Block | Lower Block | Lower | - | -1 | 0 | Ends turn |
 Block | Full Block | Upper/Lower | - | -2 | 0 | Ends turn |
+Draw | Kiss the Ring | - | - | 4 | 0 | - |
+Draw | Blood on the Sand | - | - | 6 | 20 | Deal 5 damage to yourself |
+Draw | Please the Crowd | - | - | - | - | At end of turn: 20 SP + 2 Cards per enemy defeated |
 
 </summary>
 </details>
