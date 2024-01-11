@@ -6,7 +6,7 @@ Mechanics for the Card Game element of the game
 ## List of Mechanics 
 </summary>
 
-#Resources
+# Resources
 
 * Your HP: Amount of damage you take before you concede the fight
 
@@ -18,32 +18,32 @@ Mechanics for the Card Game element of the game
 > * When you land a 4th of the same combo in a row, your combo meter is halved, rounded down.
 > * If a card is played outside of a combo. Your combo meter goes to 0. 
 
-*SP (Spectacle Points): A point system to represent how ‘enjoyable’ a fight was to watch, used as the primary scoring system. 
+* SP (Spectacle Points): A point system to represent how ‘enjoyable’ a fight was to watch, used as the primary scoring system. 
 > * Each card will have a number of SP associated with it. 
 > * SP are calculated by adding up the SP on each card in a combo, multiplying it by the combo meter and adding it to your current score.
 
-*Block: Number of hits the player can block in the enemy phase
+* Block: Number of hits the player can block in the enemy phase
 
-#Game Phases
-*Starting Phase:
+# Game Phases
+* Starting Phase:
 >*Player draws 4 cards to their hand from the deck. Their HP meter is full. They have 0 combo and 0 SP
 
-*Player Phase: This is the time that your character plays their cards.
+* Player Phase: This is the time that your character plays their cards.
 >*At the beginning of the turn, you draw a card from the deck.
 >*When a card is played, it goes to the discard pile. 
 >*Player phase ends when they cannot play any more cards or when they choose to.
 >*There is no limit on how many cards to play in a turn, as long as they are in hand and the player has the cost.  
 
-*Enemy Phase: This is the phase where the opponents attack
+* Enemy Phase: This is the phase where the opponents attack
 *>The opponent's attack 
 
-#Other Mechanics
+# Other Mechanics
 
-*Position: Your character and cards can have the following positions: Mid, Upper and Lower 
+* Position: Your character and cards can have the following positions: Mid, Upper and Lower 
 >*Upper:
 >*Lower:
 
-*Blocking: Playing a block card increases your block number by the number denoted on the card. During the defend phase, while the block number is greater than 0, it negates 1 hit, and block number decreases by 1. 
+* Blocking: Playing a block card increases your block number by the number denoted on the card. During the defend phase, while the block number is greater than 0, it negates 1 hit, and block number decreases by 1. 
 
 </summary>
 </details>
