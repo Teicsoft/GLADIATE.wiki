@@ -3,7 +3,7 @@ Emmett
 
 Deconstruction of game details into actionable steps for purpose of code creation. Subject to multiple reiterations during the development purposes.
 
-# Game phases
+## Game phases
 - Game Start = Draw 4, health set to full, Combo and SP values set to 0
 - Player Phase = Draw a card -> Play Card(s) -> Resolve Card(s) -> Discard Played Card(s) -> End Phase
 	No limit on number of cards played (excluding cost and availability)
