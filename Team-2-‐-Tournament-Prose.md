@@ -61,7 +61,7 @@ Caligula, but cyber. Has become the horrible beating techno-heart at the center 
 
 Unlike the vast majority of the powerful elite of the Arenacropolis Senator Horse is not augmented by technology, nor can he speak. He is, in fact, just a horse. Albeit a very handsome horse who has been voted "Best Senator" ten years running.
 
-### Enemy Factions
+### Potential Enemy Factions
 
 **THE LOSERS**
 
