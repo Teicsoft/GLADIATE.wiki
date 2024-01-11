@@ -69,7 +69,9 @@ Unlike the vast majority of the powerful elite of the Arenacropolis Senator Hors
 
 **OVERZEALOUS SPECTATORS**
 
-**NEW IBERIAN LIZARD DELEGATION**
+**AUGMENTED CHARIOTEERS**
+
+**NEW IBERIAN LIZARD COUNCIL DELEGATION**
 
 **SENATE ALL-STARS**
 
