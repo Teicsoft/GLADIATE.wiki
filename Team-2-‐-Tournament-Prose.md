@@ -40,9 +40,15 @@ In a similar vein, gore should either be very abstract (sprays red particle effe
 ### Player Characters
 
 **GAIUS GENERICUS**:
-Standard protagonist, to a fault. Has been on the Heroes Journey so long that the text has started to blur. Perhaps the same madness that lead to the sprawling arena-complexes has also lead to Protagonist Syndrome. He knows he has to overcome adversity and emerge victorious, but he's a little hazy on the details. This leads to him saying stuff like "VICTORY IS MY TRUE PRIZE" and "THE HEART OF A HERO IS THE SWORD OF TRUTH" and "I LOVE ACHIEVING GOALS". This makes him quite popular in the Arenacropolis, where the crowds care little for substance.
+Standard protagonist, to a fault. Has been on the Hero's Journey so long that the text has started to blur. Perhaps the same madness that lead to the sprawling arena-complexes has also lead to Protagonist Syndrome. He knows he has to overcome adversity and emerge victorious, but he's a little hazy on the details. This leads to him saying stuff like "VICTORY IS MY TRUE PRIZE" and "THE HEART OF A HERO IS THE SWORD OF TRUTH" and "I LOVE ACHIEVING GOALS". This makes him quite popular in the Arenacropolis, where the crowds care little for substance.
 
 If we get to the stage of multiple characters and character-specific cards, he might utilize Fans and Crowd Adoration as resoruces.
+
+**THE GOON**
+
+A.K.A. Gunius Caesar. The Goon is the natural answer to the question posed by the Arenacropolis' bloodthirsty logic. They have dedicated themselves to becoming the ultimate lifeform, and aim to prove it by beating any challenge the arena can serve up.
+
+They have mastered the Eighty Four Legionary Muscle Groups. They have memorised the Fourteen Permitted Grapples, and invented a few more. They have sought out and drank the Seventeen Fortifying Wines. They have cultivated and consumed the Five Assorted Fruits. They have learned the "Third Lung" style of combat shouting.  They have learned the art of the Ultimate Warmup from a now-extinct tribe of sentient mongoose. They have undergone strength training until they were able to move the Parthenon left by 1 inch. They have eaten a simply grotesque amount of cheese.
 
 ### Non-Player Characters
 
