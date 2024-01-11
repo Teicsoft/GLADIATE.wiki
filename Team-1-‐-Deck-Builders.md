@@ -15,7 +15,7 @@ Deconstruction of game details into actionable steps for purpose of code creatio
 - Repeat until one player reaches 0HP
 
 ## Combat Nuances
-Block > Attack (1 to 1 hit block ratio) 
+Block > Attack (1 to 1 hit:block ratio) 
 - Future cards might hit or block more than 1 time
 
 "Positionals" - Characters/Cards can be in 3 states/target positions
