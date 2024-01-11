@@ -75,7 +75,9 @@ Unlike the vast majority of the powerful elite of the Arenacropolis Senator Hors
 
 **SENATE ALL-STARS**
 
-**CATHOLIC LIONS**
+**CHRISTIAN LIONS**
+
+**~~ORTHODOX LIONS~~**
 
 **DECIMATED REMNANT**
 
