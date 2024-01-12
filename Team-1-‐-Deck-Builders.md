@@ -89,7 +89,7 @@ Status Effects
   - Juggled, forced "Airborne" stance for opponent
   - Grounded, forced "Prone" stance for opponent
 
-Special Effecets
+Special Effects
 - Similar to "Status Effects" above, but extends to Player/NPC/Arena abilities that effect the combat
 - Adds additional variables to the combat such as:
   - Card Burn
