@@ -36,9 +36,9 @@ Mechanics for the Card Game element of the game
 
 
 * Enemy Phase: This is the phase where the opponents attack
-> * The opponent will randomly do a move pulled from a list of moves that the player can do. 
+> * The opponent will randomly do a move pulled from a list of moves that is specific to that enemy type. 
 
-# Status effects: Only one can be applied at one time. The new status effect overrides the previous effect. 
+* Status effects: Only one can be applied at one time. The new status effect overrides the previous effect. 
 > * Grapple: An effect that, if applied by you or your opponent, both gain the effect of grappled.  
 > * Juggled: Applied to the opponent. The opponent is in the air for the remainder of the round or if pulled back down by the player. 
 > * Grounded: Applied to the opponent. The opponent is prone for the remainder of the round or if pulled back up by the player. 
