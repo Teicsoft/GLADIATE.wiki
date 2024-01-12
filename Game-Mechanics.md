@@ -24,6 +24,8 @@ Mechanics for the Card Game element of the game
 
 * Block: Number of hits the player can block in the enemy phase
 
+* Currency: Outside of battle, you can buy things in the shop using the currency you gained on the way. The currency is calculated by getting the sqrt(SP) at the end of the match, rounded to the nearest 5. 
+
 # Game Phases
 * Starting Phase:
 > *Player draws 4 cards to their hand from the deck. Their HP meter is full. They have 0 combo and 0 SP
