@@ -29,10 +29,10 @@ Mechanics for the Card Game element of the game
 > *Player draws 4 cards to their hand from the deck. Their HP meter is full. They have 0 combo and 0 SP
 
 * Player Phase: This is the time that your character plays their cards.
-> *At the beginning of the turn, you draw to 4 cards in hand from the deck.
-> *When a card is played, it goes to the discard pile. 
-> *Player phase ends when they cannot play any more cards or when they choose to.
-> *There is no limit on how many cards to play in a turn, as long as they are in hand and the player has the cost.  
+> * At the beginning of the turn, you draw to 4 cards in hand from the deck.
+> * When a card is played, it goes to the discard pile. 
+> * Player phase ends when they cannot play any more cards or when they choose to.
+> * There is no limit on how many cards to play in a turn, as long as they are in hand and the player has the cost.  
 
 
 * Enemy Phase: This is the phase where the opponents attack
