@@ -15,21 +15,35 @@ Deconstruction of game details into actionable steps for purpose of code creatio
 - Repeat until one player reaches 0HP
 
 ## Combat Nuances
-Block > Attack (1 to 1 hit:block ratio) 
+
+Blocking
+- Block > Attack (1 to 1 hit:block ratio) 
+- Players can stack block cards to prevent/mitigate a chain of hit cards and/or damage
 - Future cards might hit or block more than 1 time
 
-"Positionals" - Characters/Cards can be in 3 states/target positions
-- 1 Neutral (Mid) - Standing normally - All Attack types can hit
-- 2 Prone (Lower) - On floor - High attacks miss, specific Low attacks gain bonus
-- 3 Airborne (Upper)- Knocked up in air - Low attacks miss, specific High attacks gain bonus
+"Positionals" 
+- Characters/Cards can be in 3 states/target positions
+  - 1 Neutral (Mid) - Standing normally - All Attack types can hit
+  - 2 Prone (Lower) - On floor - High attacks miss, specific Low attacks gain bonus
+  - 3 Airborne (Upper)- Knocked up in air - Low attacks miss, specific High attacks gain bonus
+- Future cards may allow players change their own position
 
-Combo cards fill a "combo meter"
-- Chaining combo's increase the meter (reduced benefits after 4 combos)
-- Breaking a combo resets the meter
-- Need logic to check a card combo vs our set list, also to identify "best" or "selected" combo if multiple are flagged (i.e., sections of a combo chain could contain multiple smaller combo's either relevant or not relevant to the overall combo chain)
+Combos
+- Combo cards fill a "combo meter"
+  - Chaining combo's increase the meter (reduced benefits after 4 combos)
+  - Breaking a combo resets the meter
+  - Need logic to check a card combo vs our set list, also to identify "best" or "selected" combo if multiple are flagged (i.e., sections of a combo chain could contain multiple smaller combo's either relevant or not relevant to the overall combo chain)
+
+- **_Dev Question_** How should these work?
+  - Should a player declare they are making a combo?
+  - Does the player only play their card combos and the game checks if they created a combo chain
+  - Should combo's happen on top of the standard card effects? 
+    - e.g., Punch + Punch = Pummel, should the attack sequence do _"Punch, Punch, Pummel"_ or change the sequence into _"Pummel"_?
 
 ## Spectacle Points (SP)
 - A post-fight rating to determing the crowd's enjoyment
 - Rating is calculated from combo's done in a fight (adding the use cards' SP value) and multiplying it with the combo meter
 - Total SP = ComboSP * Combo Meter
 - ComboSP = Sum total of each successful Combo's card SP value(s)
+
+- **_Dev Note_** Current talks mentioned setting the combo meter to 0 on breaking a chain, resulting in the SP calculator defaulting to 0 after the game, we assume the intention is that the existing SP is still added as default and the more combo's chained together then multiplies the value. We advise keeping the Combo Meter at 1 so it can still produce a score.
