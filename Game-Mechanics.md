@@ -16,7 +16,7 @@ Mechanics for the Card Game element of the game
 > * The combo meter increases by one when you successfully land a combo. 
 > * When you land 3 of the same combo in a row, you get an extra 3 combo points added to your meter
 > * When you land a 4th of the same combo in a row, your combo meter is halved, rounded down.
-> * If a card is played outside of a combo. Your combo meter goes to 0. 
+> * If a card is played outside of a combo, your combo meter decreases by 2^n, where n is the number of cards played since the last combo. 
 
 * SP (Spectacle Points): A point system to represent how ‘enjoyable’ a fight was to watch, used as the primary scoring system. 
 > * Each card will have a number of SP associated with it. 
@@ -28,24 +28,33 @@ Mechanics for the Card Game element of the game
 
 # Game Phases
 * Starting Phase:
-> *Player draws 4 cards to their hand from the deck. Their HP meter is full. They have 0 combo and 0 SP
+> * Player draws 4 cards to their hand from the deck. Their HP meter is full. They have 0 combo and 0 SP
 
-* Player Phase: This is the time that your character plays their cards.
+* Player Phase: This is when your character plays their cards.
 > * At the beginning of the turn, you draw to 4 cards in hand from the deck.
 > * When a card is played, it goes to the discard pile. 
-> * Player phase ends when they cannot play any more cards or when they choose to.
+> * The player phase ends when they cannot play any more cards or when they choose to.
 > * There is no limit on how many cards to play in a turn, as long as they are in hand and the player has the cost.  
 
-
 * Enemy Phase: This is the phase where the opponents attack
-> * The opponent will randomly do a move pulled from a list of moves that is specific to that enemy type. 
+> * The opponent will randomly perform a move pulled from a list of moves specific to that enemy type.
+> * This can be either: Attack, Block, Effect or Combo(High level) 
+> * If the enemy blocks a move from a combo, the combo no longer takes effect. 
+
+# Other Effects
 
 * Status effects: Only one can be applied at one time. The new status effect overrides the previous effect. 
 > * Grapple: An effect that, if applied by you or your opponent, both gain the effect of grappled.  
 > * Juggled: Applied to the opponent. The opponent is in the air for the remainder of the round or if pulled back down by the player. 
 > * Grounded: Applied to the opponent. The opponent is prone for the remainder of the round or if pulled back up by the player. 
 
-* Blocking: Playing a block card increases your block number by the number denoted on the card. During the defend phase, while the block number is greater than 0, it negates 1 hit, and block number decreases by 1. 
+* Blocking: Playing a block card increases your block number by the number denoted on the card. 
+> * A card can block either upper attacks, lower attacks, or both (Stronger late-game cards).
+> * During the enemy phase, while the block number is greater than 0, it negates 1 hit, and the block number decreases by 1. 
+
+* Healing: Adds to HP
+> * Healing between fights: Purchase wine from shops along the way, which act as health potions
+> * Healing during fights
 
 </summary>
 </details>
