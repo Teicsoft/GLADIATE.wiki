@@ -37,11 +37,10 @@ Mechanics for the Card Game element of the game
 * Enemy Phase: This is the phase where the opponents attack
 *>The opponent's attack 
 
-# Other Mechanics
-
-* Position: Your character and cards can have the following positions: Mid, Upper and Lower 
->*Upper:
->*Lower:
+# Status effects: Only one can be applied at one time. The new status effect overrides the previous effect. 
+*> Grapple: An effect that if applied by you or your opponent, both gain the effect. 
+*> Juggled: Applied to the opponent. The opponent is in the air for the remainder of the round or if pulled back down. 
+*> Grounded: Applied to the opponent. The opponent is prone for the remainder of the round or if pulled back up. 
 
 * Blocking: Playing a block card increases your block number by the number denoted on the card. During the defend phase, while the block number is greater than 0, it negates 1 hit, and block number decreases by 1. 
 
