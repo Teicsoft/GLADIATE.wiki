@@ -77,7 +77,7 @@ Combos
 
 - **_Dev Question_** How should these work?
   - Should a player declare they are making a combo?
-  - Does the player only play their card combos and the game checks if they created a combo chain
+  - Does the player only play their card and the game checks if they created a combo chain?
   - Should combo's happen on top of the standard card effects? 
     - e.g., Punch + Punch = Pummel, should the attack sequence do _"Punch, Punch, Pummel"_ or change the sequence into _"Pummel"_?
 
