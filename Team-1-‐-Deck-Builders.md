@@ -37,7 +37,7 @@ Currency
 - Gained by completing fights
 - Spectacle Points (SP) effect the payout, higher SP means higher payout
   - Current calculation is the square root of the fight's SP value, rounded to the nearest value of 5
-  - sqrt(SP) -> Value rounded
+  - sqrt(SP) -> Value rounded to nearest 5
 - Used in Shop nodes to purchase cards/items/healing/etc.
 
 ## Game phases
@@ -54,6 +54,10 @@ Currency
 ## Combat Nuances
 
 Blocking
+- Split into 3 blocking zones for its respective attacking areas
+  - Upper
+  - Lower
+  - All/Both (A stronger late-game card)
 - Block > Attack (1 to 1 hit:block ratio) 
 - Players can stack block cards to prevent/mitigate a chain of hit cards and/or damage
 - Future cards might hit or block more than 1 time
@@ -76,6 +80,25 @@ Combos
   - Does the player only play their card combos and the game checks if they created a combo chain
   - Should combo's happen on top of the standard card effects? 
     - e.g., Punch + Punch = Pummel, should the attack sequence do _"Punch, Punch, Pummel"_ or change the sequence into _"Pummel"_?
+
+Status Effects
+- Applied to characters via "card effects"
+- Only 1 can be active at a time, applying new status overrides any existing status
+- Currently aligns with changing character positionals, forcing the character into a specific positional stance for the round, or until the attacking player plays a card that changes the positional stance
+  - Grapple, forced "Neutral" stance for both players
+  - Juggled, forced "Airborne" stance for opponent
+  - Grounded, forced "Prone" stance for opponent
+
+Special Effecets
+- Similar to "Status Effects" above, but extends to Player/NPC/Arena abilities that effect the combat
+- Adds additional variables to the combat such as:
+  - Card Burn
+  - Buffs/Debuffs
+  - Forced position changes
+  - Custom combo/ Special attack
+  - Environmental Hazzard(s)
+- Currently unknown if the player will know of the specific effect until entering the combat
+- Currently undecided if these are automatically applied or triggered by certain conditions
 
 ## Spectacle Points (SP) Generation
 - A post-fight rating to determing the crowd's enjoyment
