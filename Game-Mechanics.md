@@ -26,21 +26,22 @@ Mechanics for the Card Game element of the game
 
 # Game Phases
 * Starting Phase:
->*Player draws 4 cards to their hand from the deck. Their HP meter is full. They have 0 combo and 0 SP
+> *Player draws 4 cards to their hand from the deck. Their HP meter is full. They have 0 combo and 0 SP
 
 * Player Phase: This is the time that your character plays their cards.
->*At the beginning of the turn, you draw a card from the deck.
->*When a card is played, it goes to the discard pile. 
->*Player phase ends when they cannot play any more cards or when they choose to.
->*There is no limit on how many cards to play in a turn, as long as they are in hand and the player has the cost.  
+> *At the beginning of the turn, you draw to 4 cards in hand from the deck.
+> *When a card is played, it goes to the discard pile. 
+> *Player phase ends when they cannot play any more cards or when they choose to.
+> *There is no limit on how many cards to play in a turn, as long as they are in hand and the player has the cost.  
+
 
 * Enemy Phase: This is the phase where the opponents attack
-*>The opponent's attack 
+> * The opponent will randomly do a move pulled from a list of moves that the player can do. 
 
 # Status effects: Only one can be applied at one time. The new status effect overrides the previous effect. 
-*> Grapple: An effect that if applied by you or your opponent, both gain the effect. 
-*> Juggled: Applied to the opponent. The opponent is in the air for the remainder of the round or if pulled back down. 
-*> Grounded: Applied to the opponent. The opponent is prone for the remainder of the round or if pulled back up. 
+> * Grapple: An effect that, if applied by you or your opponent, both gain the effect of grappled.  
+> * Juggled: Applied to the opponent. The opponent is in the air for the remainder of the round or if pulled back down by the player. 
+> * Grounded: Applied to the opponent. The opponent is prone for the remainder of the round or if pulled back up by the player. 
 
 * Blocking: Playing a block card increases your block number by the number denoted on the card. During the defend phase, while the block number is greater than 0, it negates 1 hit, and block number decreases by 1. 
 
@@ -101,8 +102,8 @@ Pummel | Punch | Punch | - | - | - | 1 | 10 | -
 Machine Gun Kicks | Kick | Kick | Kick | - | - | - | 20 | Combo x 2
 Brain Cell Killer | Headbutt | Headbutt | Headbutt | - | 10 | - | 20 | Ends turn and all block cards discarded
 ... And stay there | Throw | Kick | Kick | - | - | - | 20 | Opponent doesn't land on their turn
-Simple Combo | Punch | Punch | Block | - | - | -1 | 10 | Ends turn
-Can't touch this | Block | Block | Block | - | - | - | 20 | Ends turn |
+Simple Combo | Punch | Punch | Block | - | - | -1 | 10 | |
+Can't touch this | Block | Block | Block | - | - | - | 20 | |
 Ragdoll | Throw | [Attack] | Slam | [Attack] | - | - | 40 | Stuns Enemy |
 Footwork | Trip | Kick | Slam | Kick | - | - | 100 | x4 Damage |
 
