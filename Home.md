@@ -21,7 +21,7 @@
 | | | | | |
 | Scrum Master | | [Emmett](https://github.com/emmettirl) | [Z](https://github.com/L26Z) | [Drew](https://github.com/soma-code) | 
 | | | | | |
-| | | [Nick](https://github.com/NickGMeade) | [Aidan](https://github.com/cruxlime) | [Dave](https://github.com/MagosDave) | 
+| | | [Nick](https://github.com/Zaelsus) | [Aidan](https://github.com/cruxlime) | [Dave](https://github.com/MagosDave) | 
 | | | [Nena](https://github.com/NenaTheSilent) | [Graham](https://github.com/GrahamMOH) | [Nash](https://github.com/robertnash993) | 
 | | | [Sinéad](https://github.com/VonJellybean) | [AJ](https://github.com/DrEgoFox) | [James](https://github.com/jkeane111) | 
 | | | [Cath](https://github.com/Nyan-Cath) | [Joy](https://github.com/joyrc96) | [Micky](https://github.com/MichealMurph) | 
