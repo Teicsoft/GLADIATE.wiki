@@ -85,7 +85,7 @@ Unlike the vast majority of the powerful elite of the Arenacropolis Senator Hors
 
 ***
 
-<details >
+<details>
 <summary>
 
 ## Potential Card Names:
