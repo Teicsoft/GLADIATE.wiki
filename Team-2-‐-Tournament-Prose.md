@@ -85,12 +85,7 @@ Unlike the vast majority of the powerful elite of the Arenacropolis Senator Hors
 
 ***
 
-
 ## Potential Card Names:
-
-
-
-
 
 * Play to the Crowd
 * Spotlight
@@ -156,6 +151,5 @@ Unlike the vast majority of the powerful elite of the Arenacropolis Senator Hors
 * Et Too Brutal
 * Gore'um Ipsum
 * Marketing Deal
-
 
 ***
