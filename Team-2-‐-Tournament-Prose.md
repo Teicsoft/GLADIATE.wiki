@@ -34,8 +34,9 @@ In a similar vein, gore should either be very abstract (sprays red particle effe
 
 <details ><summary>
 
-## Character Concepts:
-<br>
+## Character Concepts:  
+
+</summary>
 
 ### Player Characters
 
@@ -80,8 +81,6 @@ Unlike the vast majority of the powerful elite of the Arenacropolis Senator Hors
 **~~ORTHODOX LIONS~~**
 
 **DECIMATED REMNANT**
-
-</summary>
 
 ***
 
@@ -152,4 +151,4 @@ Unlike the vast majority of the powerful elite of the Arenacropolis Senator Hors
 * Gore'um Ipsum
 * Marketing Deal
 
-***
+</details>
