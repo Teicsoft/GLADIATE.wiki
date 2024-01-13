@@ -86,6 +86,7 @@ Modifier | Trip | - | - | - | 10 | Grounds until the end of turn |
 Modifier | Spartackle| - | - | - | 10 | x2 Damage on Grounded Enemy |
 Modifier | Kip Up | - | - | - | 15 | Removes Grounded on next attack |
 Modifier | Showoff | - | 5 | -1 | Heal. Double SP on next combo |
+Modifier | _Dramatic Tattoo Reveal_ | - | - | - | 15 | Reduce attack of all enemies by 25% next turn. |
 Block | Upper Block | Upper | - | -1 | 0 | Ends turn |
 Block | Lower Block | Lower | - | -1 | 0 | Ends turn |
 Block | Full Block | Upper/Lower | - | -2 | 0 | Ends turn |
@@ -117,6 +118,8 @@ Simple Combo / _Another Day Another Denari_| Punch | Punch | Block | - | - | -1 
 Can't touch this/ _Hadrian's Wall_ | Block | Block | Block | - | - | - | 20 | |
 Ragdoll / _Overwhelm_ | Throw | [Attack] | Slam | [Attack] | - | - | 40 | Stuns Enemy |
 Footwork / _Is It The Sandals?_| Trip | Kick | Slam | Kick | - | - | 100 | x4 Damage |
+_Through Hardship, These Scars_ | Block | Block | Attack| - | - | - | 20 | Gain additional SP equal to damage taken this turn. Gain 1 block next turn. |
+_Ides Of March_ | ?| ?| ?| - | - | - | ?| Pick an enemy. Deal all other enemies' combined attack damage to them. |
 
 </summary>
 </details>
