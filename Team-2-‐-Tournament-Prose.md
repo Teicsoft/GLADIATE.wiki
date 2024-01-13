@@ -35,7 +35,6 @@ In a similar vein, gore should either be very abstract (sprays red particle effe
 <details ><summary>
 
 ## Character Concepts:
-***
 <br>
 
 ### Player Characters
@@ -87,10 +86,6 @@ Unlike the vast majority of the powerful elite of the Arenacropolis Senator Hors
 ***
 
 ## Potential Card Names:
-
-***
-***
-
 
 * Play to the Crowd
 * Spotlight
