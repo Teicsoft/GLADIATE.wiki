@@ -83,7 +83,7 @@ Attack | Flying Cross Body | Upper/Lower | 3 | 15 | Hits up to 3 targets, SP mul
 Attack | Dropkick | Upper | 3 | 1 | 25 | Grounds user |
 Modifier | Throw | - | - | - | 10 | Puts enemy in air until the end of turn |
 Modifier | Trip | - | - | - | 10 | Grounds until the end of turn |
-Modifier | Slam | - | - | - | 10 | x2 Damage on Grounded Enemy |
+Modifier | Spartackle| - | - | - | 10 | x2 Damage on Grounded Enemy |
 Modifier | Kip Up | - | - | - | 15 | Removes Grounded on next attack |
 Modifier | Cool Pose | - | 5 | -1 | Heal. Double SP on next combo |
 Block | Upper Block | Upper | - | -1 | 0 | Ends turn |
