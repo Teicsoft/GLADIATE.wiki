@@ -85,7 +85,7 @@ Modifier | Throw | - | - | - | 10 | Puts enemy in air until the end of turn |
 Modifier | Trip | - | - | - | 10 | Grounds until the end of turn |
 Modifier | Spartackle| - | - | - | 10 | x2 Damage on Grounded Enemy |
 Modifier | Kip Up | - | - | - | 15 | Removes Grounded on next attack |
-Modifier | Cool Pose | - | 5 | -1 | Heal. Double SP on next combo |
+Modifier | Showoff | - | 5 | -1 | Heal. Double SP on next combo |
 Block | Upper Block | Upper | - | -1 | 0 | Ends turn |
 Block | Lower Block | Lower | - | -1 | 0 | Ends turn |
 Block | Full Block | Upper/Lower | - | -2 | 0 | Ends turn |
@@ -110,13 +110,13 @@ Draw | Please the Crowd | - | - | - | - | At end of turn: 20 SP + 2 Cards per en
 Title | Card 1 | Card 2 | Card 3 | Card 4 | Effect - Damage | Effect - Draw | Effect - SPs | Effect - Other|
 -- | -- | -- | -- | -- | -- | -- | -- | --
 Pummel | Punch | Punch | - | - | - | 1 | 10 | -
-Machine Gun Kicks | Kick | Kick | Kick | - | - | - | 20 | Combo x 2
-Brain Cell Killer | Headbutt | Headbutt | Headbutt | - | 10 | - | 20 | Ends turn and all block cards discarded
-... And stay there | Throw | Kick | Kick | - | - | - | 20 | Opponent doesn't land on their turn
-Simple Combo | Punch | Punch | Block | - | - | -1 | 10 | |
-Can't touch this | Block | Block | Block | - | - | - | 20 | |
-Ragdoll | Throw | [Attack] | Slam | [Attack] | - | - | 40 | Stuns Enemy |
-Footwork | Trip | Kick | Slam | Kick | - | - | 100 | x4 Damage |
+Machine Gun Kicks / _All Roads Builder_ | Kick | Kick | Kick | - | - | - | 20 | Combo x 2
+Brain Cell Killer / _The Antithinker_| Headbutt | Headbutt | Headbutt | - | 10 | - | 20 | Ends turn and all block cards discarded
+... And stay there / _Per Aspera Ad Astra_ | Throw | Kick | Kick | - | - | - | 20 | Opponent doesn't land on their turn
+Simple Combo / _Another Day Another Denari_| Punch | Punch | Block | - | - | -1 | 10 | |
+Can't touch this/ _Hadrian's Wall_ | Block | Block | Block | - | - | - | 20 | |
+Ragdoll / _Overwhelm_ | Throw | [Attack] | Slam | [Attack] | - | - | 40 | Stuns Enemy |
+Footwork / _Is It The Sandals?_| Trip | Kick | Slam | Kick | - | - | 100 | x4 Damage |
 
 </summary>
 </details>
