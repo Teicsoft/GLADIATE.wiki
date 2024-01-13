@@ -85,11 +85,12 @@ Unlike the vast majority of the powerful elite of the Arenacropolis Senator Hors
 
 ***
 
-<details ><summary>
+<details >
+<summary>
 
 ## Potential Card Names:
 
-</summary>
+
 
 
 
@@ -157,7 +158,7 @@ Unlike the vast majority of the powerful elite of the Arenacropolis Senator Hors
 * Et Too Brutal
 * Gore'um Ipsum
 * Marketing Deal
-
+</summary>
 </details>
 
 ***
