@@ -81,19 +81,21 @@ Attack | Gallic Suplex | Upper | 8 | -1 | 35 | Can Only Target Grappled Opponent
 Attack | Lariat | Upper | 3 | 1 | 20 | Grounds opponent. If target is blocking: Cancelled and target gets 2x damage buff |
 Attack | Flying Cross Body | Upper/Lower | 3 | 15 | Hits up to 3 targets, SP multiplied by targets, damage divided by targets |
 Attack | Dropkick | Upper | 3 | 1 | 25 | Grounds user |
+Attack | _Leave It To Chance_| ?| ? | ? | ? | Discard a card and then draw a card. If it is an attack, play it automatically. |
 Modifier | Throw | - | - | - | 10 | Puts enemy in air until the end of turn |
 Modifier | Trip | - | - | - | 10 | Grounds until the end of turn |
 Modifier | Spartackle| - | - | - | 10 | x2 Damage on Grounded Enemy |
 Modifier | Kip Up | - | - | - | 15 | Removes Grounded on next attack |
 Modifier | Showoff | - | 5 | -1 | Heal. Double SP on next combo |
-Modifier | _Dramatic Tattoo Reveal_ | - | - | - | 15 | Reduce attack of all enemies by 25% next turn. |
+Modifier | _Dramatic Tattoo Reveal_ | - | - | - | 15 | Reduce attack of all enemies by 25% next turn. | 
+Modifier | _Shout Your Move Name_| - | - | 5 | All enemies gain 1 block. Gain 10 SP on subsequent cards played this turn. |
 Block | Upper Block | Upper | - | -1 | 0 | Ends turn |
 Block | Lower Block | Lower | - | -1 | 0 | Ends turn |
 Block | Full Block | Upper/Lower | - | -2 | 0 | Ends turn |
 Draw | Kiss the Ring | - | - | 4 | 0 | - |
 Draw | Blood on the Sand | - | - | 6 | 20 | Deal 5 damage to yourself |
 Draw | Please the Crowd | - | - | - | - | At end of turn: 20 SP + 2 Cards per enemy defeated |
-
+Draw | _Ominous Choir Swell_ | - | - | - | ? | Draw a card for every airborne and grounded enemy |
 
 
 </summary>
