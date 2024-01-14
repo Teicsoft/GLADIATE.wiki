@@ -89,6 +89,7 @@ Modifier | Kip Up | - | - | - | 15 | Removes Grounded on next attack |
 Modifier | Showoff | - | 5 | -1 | Heal. Double SP on next combo |
 Modifier | _Dramatic Tattoo Reveal_ | - | - | - | 15 | Reduce attack of all enemies by 25% next turn. | 
 Modifier | _Shout Your Move Name_| - | - | 5 | All enemies gain 1 block. Gain 10 SP on subsequent cards played this turn. |
+Modifier | _Swear Vengeance_| - | - | 10 | Pick an enemy. Deal 25% extra damage and gain 5 SP from attacks used on this enemy this turn. |
 Block | Upper Block | Upper | - | -1 | 0 | Ends turn |
 Block | Lower Block | Lower | - | -1 | 0 | Ends turn |
 Block | Full Block | Upper/Lower | - | -2 | 0 | Ends turn |
