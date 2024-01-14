@@ -116,7 +116,7 @@ Pummel | Punch | Punch | - | - | - | 1 | 10 | -
 Machine Gun Kicks / _All Roads Builder_ | Kick | Kick | Kick | - | - | - | 20 | Combo x 2
 Brain Cell Killer / _The Antithinker_| Headbutt | Headbutt | Headbutt | - | 10 | - | 20 | Ends turn and all block cards discarded
 ... And stay there / _Per Aspera Ad Astra_ | Throw | Kick | Kick | - | - | - | 20 | Opponent doesn't land on their turn
-Simple Combo / _Another Day Another Denari_| Punch | Punch | Block | - | - | -1 | 10 | |
+Simple Combo / _Another Day Another Denari_| Punch | Punch | Block | - | - | -1 | 10 | | [this should be an illegal combo]
 Can't touch this/ _Hadrian's Wall_ | Block | Block | Block | - | - | - | 20 | |
 Ragdoll / _Overwhelm_ | Throw | [Attack] | Slam | [Attack] | - | - | 40 | Stuns Enemy |
 Footwork / _Is It The Sandals?_| Trip | Kick | Slam | Kick | - | - | 100 | x4 Damage |
