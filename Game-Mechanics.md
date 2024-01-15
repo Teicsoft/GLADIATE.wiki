@@ -146,6 +146,17 @@ Packs are a collection of 1 or more cards that are added to the players' deck
 
 Packs are made of either 1 card multiple times, or 2 cards that work together plus 1 wildcard
 
+* Packs List
+
+>* Lariat 2-3
+>* Dropkick 2-3 / Kip Up 1-2
+>* Trip 1-2/ Slam 1-2
+>* Grapple 1-2/ Gallic Suplex 2-3
+>* Gladius 2-3
+>* Headbutt 2-3
+>* Reckless Open 1-2
+
+
 </summary>
 </details>
 
