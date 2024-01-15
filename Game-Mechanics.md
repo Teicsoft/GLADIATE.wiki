@@ -134,6 +134,20 @@ _Ides Of March_ | ?| ?| ?| - | - | - | ?| Pick an enemy. Deal all other enemies'
 ***
 
 <details>
+<summary>
+
+## Card Drafting
+
+When card drafting happens, the player will be given the option between 3 different "Packs"
+
+Packs are a collection of 1 or more cards that are added to the players' deck
+
+Packs are made of either 1 card multiple times, or 2 cards that work together plus 1 wildcard
+
+</summary>
+</details>
+
+<details>
 <summary> 
 
 ## Flowchart Of Core Gameplay Loop
