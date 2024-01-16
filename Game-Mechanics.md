@@ -80,8 +80,8 @@ Attack | Grapple | Upper | - | - | 10 | - | Grapples opponent |
 Attack | Gallic Suplex | Upper | 8 | -1 | 35 | Can Only Target Grappled Opponents |
 Attack | Lariat | Upper | 3 | 1 | 20 | Grounds opponent. If target is blocking: Cancelled and target gets 2x damage buff |
 Attack | Flying Cross Body | Upper/Lower | 3 | 15 | - | Hits up to 3 targets, SP multiplied by targets, damage divided by targets |
-Attack | Dropkick | Upper | 3 | 1 | 25 | If this attack kills an enemy, the card permanently gains +1 attack and +5SP. |
-Attack | _Calling Card_| Upper | 3 | 0 | 10 | Grounds user |
+Attack | _Calling Card_ | Upper | 3 | 1 | 25 | If this attack kills an enemy, the card permanently gains +1 attack and +5SP. |
+Attack | Dropkick | Lower | 3 | 0 | 10 | Grounds user |
 Attack | _Leave It To Chance_| ?| ? | ? | ? | Discard a card and then draw a card. If it is an attack, play it automatically. |
 Modifier | Throw | - | - | - | 10 | Puts enemy in air until the end of turn |
 Modifier | Trip | - | - | - | 10 | Grounds until the end of turn |
