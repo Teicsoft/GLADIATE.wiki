@@ -87,7 +87,7 @@ Modifier | Throw | - | - | - | 10 | Puts enemy in air until the end of turn |
 Modifier | Trip | - | - | - | 10 | Grounds until the end of turn |
 Modifier | Spartackle| - | - | - | 10 | x2 Damage on Grounded Enemy |
 Modifier | Kip Up | - | - | - | 15 | Removes Grounded on next attack |
-Modifier | Showoff | - | 5 | -1 | Heal. Double SP on next combo |
+Modifier | Showoff | - | 5 | -1 | - | Heal. Double SP on next combo |
 Modifier | _Dramatic Tattoo Reveal_ | - | - | - | 15 | Reduce attack of all enemies by 25% next turn. | 
 Modifier | _Shout Your Move Name_| - | - | - | 5 | All enemies gain 1 block. Gain 10 SP on subsequent cards played this turn. |
 Modifier | _Swear Vengeance_| - | - | - | 10 | Pick an enemy. Deal 25% extra damage and gain 5 SP from attacks used on this enemy this turn. |
