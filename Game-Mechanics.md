@@ -74,12 +74,12 @@ Attack | Punch | Upper | 2 | 1 | 10 | - |
 Attack | Kick | Lower | 5 | -1 | 10 | - |
 Attack | Gladius | Upper | 7 | -1 | 15 | - |
 Attack | Headbutt | Upper | 10 | 1 | 30 | Deals 2 damage to yourself |
-Attack | Reckless Open | Upper | 10 | -3 +3 | Stuns Enemy |
-Attack | Judo Throw | Upper | 1 | 10 | 3x Damage and SP against Grappled opponent |
-Attack | Grapple | Upper | - | - | 10 | Grapples opponent |
+Attack | Reckless Open | Upper | 10 | -3 +3 | - | Stuns Enemy |
+Attack | Judo Throw | Upper | 1 | 10 | - | 3x Damage and SP against Grappled opponent |
+Attack | Grapple | Upper | - | - | 10 | - | Grapples opponent |
 Attack | Gallic Suplex | Upper | 8 | -1 | 35 | Can Only Target Grappled Opponents |
 Attack | Lariat | Upper | 3 | 1 | 20 | Grounds opponent. If target is blocking: Cancelled and target gets 2x damage buff |
-Attack | Flying Cross Body | Upper/Lower | 3 | 15 | Hits up to 3 targets, SP multiplied by targets, damage divided by targets |
+Attack | Flying Cross Body | Upper/Lower | 3 | 15 | - | Hits up to 3 targets, SP multiplied by targets, damage divided by targets |
 Attack | Dropkick | Upper | 3 | 1 | 25 | If this attack kills an enemy, the card permanently gains +1 attack and +5SP. |
 Attack | _Calling Card_| Upper | 3 | 0 | 10 | Grounds user |
 Attack | _Leave It To Chance_| ?| ? | ? | ? | Discard a card and then draw a card. If it is an attack, play it automatically. |
@@ -89,8 +89,8 @@ Modifier | Spartackle| - | - | - | 10 | x2 Damage on Grounded Enemy |
 Modifier | Kip Up | - | - | - | 15 | Removes Grounded on next attack |
 Modifier | Showoff | - | 5 | -1 | Heal. Double SP on next combo |
 Modifier | _Dramatic Tattoo Reveal_ | - | - | - | 15 | Reduce attack of all enemies by 25% next turn. | 
-Modifier | _Shout Your Move Name_| - | - | 5 | All enemies gain 1 block. Gain 10 SP on subsequent cards played this turn. |
-Modifier | _Swear Vengeance_| - | - | 10 | Pick an enemy. Deal 25% extra damage and gain 5 SP from attacks used on this enemy this turn. |
+Modifier | _Shout Your Move Name_| - | - | - | 5 | All enemies gain 1 block. Gain 10 SP on subsequent cards played this turn. |
+Modifier | _Swear Vengeance_| - | - | - | 10 | Pick an enemy. Deal 25% extra damage and gain 5 SP from attacks used on this enemy this turn. |
 Block | Upper Block | Upper | - | -1 | 0 | Ends turn |
 Block | Lower Block | Lower | - | -1 | 0 | Ends turn |
 Block | Full Block | Upper/Lower | - | -2 | 0 | Ends turn |
