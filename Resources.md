@@ -56,6 +56,9 @@
 * [Introduction to Shaders in Godot](https://www.youtube.com/watch?v=nyFzPaWAzeQ)
 * [Creating a simple but full game loop](https://www.youtube.com/watch?v=_hkSCSvk4_4)
 * [Setting up basic JRPG-like dialogues](https://www.youtube.com/watch?v=L-OaaiJk22w)
+* [Adding a Grappling hook to my indie game](https://www.youtube.com/watch?v=xzaeBSKn22k)
+* [Godot 4 post processing: 3d pixel art shader](https://www.youtube.com/watch?v=WBoApONC7bM)
+* [Phantom Camera for Godot](https://youtu.be/1Gtvr-Jk-iE?si=u8Ty_wzlXzJbhFIV)
 
 
 </details>
@@ -77,6 +80,7 @@
 * [How to make 2D game art! Simple assets, even if you are bad at drawing](https://www.youtube.com/watch?v=bKgi6WcXtCY)
 * [How to make 2D game Animations in Unity](https://www.youtube.com/watch?v=EmbA-AitPow)
 * [Three ASEPRITE extensions you must have](https://www.youtube.com/watch?v=1M3niV7jooU)
+* [Creating a rig from scratch | Smack studio](https://www.youtube.com/watch?v=A94-b6yDR4g)
 
 </details>
 
@@ -131,6 +135,7 @@
 * [Teicóg Mascot Gallery](https://teicsoft.ie/pages/media/Mascot.html)
 * [Scrum 1 Pager](https://www.thescrummaster.co.uk/the-simple-guide-to-scrum-1-pager/)
 * [Font Library](https://fontlibrary.org/)
+* [Table to markdown converter](https://tabletomarkdown.com/convert-spreadsheet-to-markdown/)
 
 
 ***
