@@ -47,6 +47,7 @@
 * [First Contributions Github](https://github.com/firstcontributions/first-contributions)
 * [W3 Schools C#](https://www.w3schools.com/cs/index.php)
 * [Unit Testing in Godot](https://docs.godotengine.org/en/stable/contributing/development/core_and_modules/unit_testing.html)
+* [C# Docs](https://learn.microsoft.com/en-us/dotnet/csharp/)
 
 ### Videos
 * [Video | Using Godot + C# + Visual Studio](https://www.youtube.com/watch?v=Yi1iIM-B7XQ)
