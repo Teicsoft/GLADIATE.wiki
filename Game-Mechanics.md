@@ -78,7 +78,7 @@ Attack | Reckless Open | Upper | 10 | -3 +3 | - | Stuns Enemy |
 Attack | Judo Throw | Upper | 1 | 10 | - | 3x Damage and SP against Grappled opponent |
 Attack | Grapple | Upper | - | - | 10 | - | Grapples opponent |
 Attack | Gallic Suplex | Upper | 8 | -1 | 35 | Can Only Target Grappled Opponents |
-Attack | Lariat | Upper | 3 | 1 | 20 | Grounds opponent. If target is blocking: Cancelled and target gets 2x damage buff |
+Attack | Lariat / _Secretariat's Lariat_ | Upper | 3 | 1 | 20 | Grounds opponent. If target is blocking: Cancelled and target gets 2x damage buff |
 Attack | Flying Cross Body | Upper/Lower | 3 | 15 | - | Hits up to 3 targets, SP multiplied by targets, damage divided by targets |
 Attack | _Calling Card_ | Upper | 3 | 1 | 25 | If this attack kills an enemy, the card permanently gains +1 attack and +5SP. |
 Attack | Dropkick | Lower | 3 | 0 | 10 | Grounds user |
@@ -86,7 +86,7 @@ Attack | _Leave It To Chance_| ?| ? | ? | ? | Discard a card and then draw a car
 Modifier | Throw | - | - | - | 10 | Puts enemy in air until the end of turn |
 Modifier | Trip | - | - | - | 10 | Grounds until the end of turn |
 Modifier | Spartackle| - | - | - | 10 | x2 Damage on Grounded Enemy |
-Modifier | Kip Up | - | - | - | 15 | Removes Grounded on next attack |
+Modifier | Kip Up /_Handspring_ | - | - | - | 15 | Removes Grounded on next attack |
 Modifier | Showoff | - | 5 | -1 | - | Heal. Double SP on next combo |
 Modifier | _Dramatic Tattoo Reveal_ | - | - | - | 15 | Reduce attack of all enemies by 25% next turn. | 
 Modifier | _Shout Your Move Name_| - | - | - | 5 | All enemies gain 1 block. Gain 10 SP on subsequent cards played this turn. |
