@@ -74,7 +74,7 @@ Attack | Punch | Upper | 2 | 1 | 10 | - |
 Attack | Kick | Lower | 5 | -1 | 10 | - |
 Attack | Gladius | Upper | 7 | -1 | 15 | - |
 Attack | Headbutt | Upper | 10 | 1 | 30 | Deals 2 damage to yourself |
-Attack | Reckless Open | Upper | 10 | -3 +3 | - | Stuns Enemy |
+Attack | Reckless Open / _Plot Twist_ | Upper | 10 | -3 +3 | - | Stuns Enemy |
 Attack | Judo Throw | Upper | 1 | 10 | - | 3x Damage and SP against Grappled opponent |
 Attack | Grapple | Upper | - | - | 10 | - | Grapples opponent |
 Attack | Gallic Suplex | Upper | 8 | -1 | 35 | Can Only Target Grappled Opponents |
