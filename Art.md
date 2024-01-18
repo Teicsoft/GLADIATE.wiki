@@ -16,7 +16,7 @@ https://www.youtube.com/watch?v=A94-b6yDR4g
 
 Be sure to check how the front and back of the sprite look before proceeding to create bones. SmackStudio has basic editing capabilities to fix any awkward looking parts of the new back part of the sprite.
 
-Once the bones are in place, you can bring the rig into the animation editor and begin keyframing animations.
+Once the bones are in place, you can bring the rig into the animation editor and begin keyframing animations. You create these animations on button inputs/actions for the SmackStudio game, so it can be handy to have a way to keep track of what each animation is, and disabling button inputs that you haven't created an animation for. Whenever ready, you can export all animations as a spritesheet from SmackStudio. The spritesheet will be named after the button input/action, so it would be best to rename it a fitting name for the animation instead.
 
 ### Aseprite
 
