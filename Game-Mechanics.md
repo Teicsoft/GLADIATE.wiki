@@ -101,6 +101,41 @@ Draw | Please the Crowd | - | - | - | - | At end of turn: 20 SP + 2 Cards per en
 Draw | _Ominous Choir Swell_ | - | - | - | ? | Draw a card for every airborne and grounded enemy |
 Draw | _Desperate Struggle_ | - | - | 4 | 5 | Discard your hand and draw 4 cards. Deal damage to EVERYONE equal to number of cards discarded.|
 
+CARA'S CRAZY KARD KORNER
+
+These are card concepts I am throwing out that vaguely match the flavour of the card name. Don't even know if they are combos or cards. I'm not adding specific values because they would probably be unbalanced anyway, so feel free to tinker with these or consign them to the Sewers.
+
+_Spotlight_ - Remove (?) block. Gain (?) SP per block removed
+_Cartwheel_ - Draw (?) cards. Gain (?) SP.
+_Gratuitous Backflip_ - Can only be played if you took no damage last turn. Gain (?) SP and draw (?) cards.
+_Vogue_ - Gain (?) SP. If you played a combo this turn, play this card again.
+_Soliloquy_ - Ground an enemy. Gain (?) SP per card played this turn.
+_Theme Music_ - For the next (?) turns, draw (?) extra card(s) during draw phase.
+_Dramatic Pause_ - Your next combo this turn is (played twice?) (double SP value?)
+_Crying_ - Lose (?) SP. Gain (?) Block.
+_Double Down_ - Draw a card and immediately play it twice.
+_Recite Poetry_ - Draw (?) cards, Stun (?) enemy. Gain or lose SP randomly within a range (e.g., -5 to +5)
+_Come Closer...._ - Inflict Airborne on an enemy that attacked you last turn. Gain (?) SP.
+_Flashback_ - Choose a card you played last turn from your discard. Play it immediately.
+_Animal Companion_ - Gain (?) SP. Add the Heroic Sacrifice card to your hand next turn.
+_Heroic Sacrifice_ - Block (?) attacks this turn. Gain (?) SP. Both Animal Companion and this card are removed from your deck for the remainder of this battle.
+_Improvise_ - Add a random card to your hand. It's worth (x?) SP this turn.
+_Recurring Motif_ - Gain (?) SP. This card gains (+?) SP PERMANENTLY for the rest of the campaign.
+_Incite Riot_ - Lose (?) SP. Randomly ground or inflict airborne on (?) enemies.
+_Redemption Arc_ - Deal (?) damage to an enemy. Do (?) more damage if you lost SP this turn.
+_Blindfold_ - Your next (attack? combo?) does no damage but gains (x?) SP.
+_Shotcaller_ - Deal (?) damage to an enemy. Your next attack will inflict (Airborne/Grounded) on that enemy.
+_Ting!_ - Can only be played after a combo. Draw (?) cards.
+_Impromptu Musical Number_ - Gain (?) SP and draw (?) cards. You cannot play attacks for the remainder of the turn.
+_Exposition_ - Remove (?) block from yourself. Draw cards equal to block removed.
+_Mental Math_ - Deal damage to (?) enemies equal to the number of cards drawn + discarded this turn + number of enemies remaining.
+_Are You Not Entertained_ - Gain (?) SP per enemy grounded, stunned or made airborne this turn.
+_Play Possum_ - Gain (?) block. You cannot gain SP for ther emainder of the turn.
+_Previously Unrevealed Grappling Hook_ - Gain (?) SP, deal (?) damage to an enemy, (+?) if they are grounded or airborne.
+_Dervish_ - Deal (?) damage to all enemies.
+_Vexing Grin_ - Deal (?) damage to an enemy. (add? multiply) damage based on your current Block.
+_Reveal Demonic Heritage_ - Every attack plaed this turn deals (+?) damage. Every card played this turn reduces your SP by (?).
+_Double Down_ - Play only after playing the same card twice in a row this turn. Deal )?) damage to an enemy and gain (?) SP.
 
 </summary>
 </details>
