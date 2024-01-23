@@ -56,6 +56,10 @@ Mechanics for the Card Game element of the game
 > * Healing between fights: Purchase wine from shops along the way, which act as health potions
 > * Healing during fights
 
+* Stunned
+> * If an enemy has block, it removes all block
+> * If an enemy doesn't have block, enemy loses next turn
+
 </summary>
 </details>
 
@@ -91,10 +95,10 @@ Modifier | Showoff | - | 5 | -1 | - | Heal. Double SP on next combo |
 Modifier | _Dramatic Tattoo Reveal_ | - | - | - | 15 | Reduce attack of all enemies by 25% next turn. | 
 Modifier | _Shout Your Move Name_| - | - | - | 5 | All enemies gain 1 block. Gain 10 SP on subsequent cards played this turn. |
 Modifier | _Swear Vengeance_| - | - | - | 10 | Pick an enemy. Deal 25% extra damage and gain 5 SP from attacks used on this enemy this turn. |
-Block | Upper Block | Upper | - | -1 | 0 | Ends turn |
-Block | Lower Block | Lower | - | -1 | 0 | Ends turn |
-Block | Full Block | Upper/Lower | - | -2 | 0 | Ends turn |
-Block | _Come Closer_ | Upper/Lower | - | - | 0 | Ends turn. If an enemy attacks you this turn, deal 5 damage and gain 10SP. |
+Block | Upper Block | Upper | - | -1 | 0 | Add 1 upper block |
+Block | Lower Block | Lower | - | -1 | 0 | Add 1 lower block |
+Block | Full Block | Upper/Lower | - | -2 | 0 | Add 1 upper and lower block |
+Block | _Come Closer_ | Upper/Lower | - | - | 0 | If an enemy attacks you this turn, deal 5 damage and gain 10SP. |
 Draw | Kiss the Ring | - | - | 4 | 0 | - |
 Draw | Blood on the Sand | - | - | 6 | 20 | Deal 5 damage to yourself |
 Draw | Please the Crowd | - | - | - | - | At end of turn: 20 SP + 2 Cards per enemy defeated |
