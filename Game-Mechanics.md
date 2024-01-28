@@ -72,38 +72,36 @@ Mechanics for the Card Game element of the game
 
 </summary>
 
-Type of Card | Title | Position | Damage/Heal | Draw/Discard | Spectacle Points | Extra effect |
--- | -- | -- | -- | -- | -- | --|
-Attack | Punch | Upper | 2 | 1 | 10 | - |
-Attack | Kick | Lower | 5 | -1 | 10 | - |
-Attack | Gladius | Upper | 7 | -1 | 15 | - |
-Attack | Headbutt | Upper | 10 | 1 | 30 | Deals 2 damage to yourself |
-Attack | Reckless Open / _Plot Twist_ | Upper | 10 | -3 +3 | - | Stuns Enemy |
-Attack | Judo Throw | Upper | 1 | 10 | - | 3x Damage and SP against Grappled opponent |
-Attack | Grapple | Upper | - | - | 10 | - | Grapples opponent |
-Attack | Gallic Suplex | Upper | 8 | -1 | 35 | Can Only Target Grappled Opponents |
-Attack | Lariat / _Secretariat's Lariat_ | Upper | 3 | 1 | 20 | Grounds opponent. If target is blocking: Cancelled and target gets 2x damage buff |
-Attack | Flying Cross Body | Upper/Lower | 3 | 15 | - | Hits up to 3 targets, SP multiplied by targets, damage divided by targets |
-Attack | _Calling Card_ | Upper | 3 | 1 | 25 | If this attack kills an enemy, the card permanently gains +1 attack and +5SP. |
-Attack | Dropkick | Lower | 3 | 0 | 10 | Grounds user |
-Attack | _Leave It To Chance_| ?| ? | ? | ? | Discard a card and then draw a card. If it is an attack, play it automatically. |
-Modifier | Throw | - | - | - | 10 | Puts enemy in air until the end of turn |
-Modifier | Trip | - | - | - | 10 | Grounds until the end of turn |
-Modifier | Spartackle| - | - | - | 10 | x2 Damage on Grounded Enemy |
-Modifier | Kip Up /_Handspring_ | - | - | - | 15 | Removes Grounded on next attack |
-Modifier | Showoff | - | 5 | -1 | - | Heal. Double SP on next combo |
-Modifier | _Dramatic Tattoo Reveal_ | - | - | - | 15 | Reduce attack of all enemies by 25% next turn. | 
-Modifier | _Shout Your Move Name_| - | - | - | 5 | All enemies gain 1 block. Gain 10 SP on subsequent cards played this turn. |
-Modifier | _Swear Vengeance_| - | - | - | 10 | Pick an enemy. Deal 25% extra damage and gain 5 SP from attacks used on this enemy this turn. |
-Block | Upper Block | Upper | - | -1 | 0 | Add 1 upper block |
-Block | Lower Block | Lower | - | -1 | 0 | Add 1 lower block |
-Block | Full Block | Upper/Lower | - | -2 | 0 | Add 1 upper and lower block |
-Block | _Come Closer_ | Upper/Lower | - | - | 0 | If an enemy attacks you this turn, deal 5 damage and gain 10SP. |
-Draw | Kiss the Ring | - | - | 4 | 0 | - |
-Draw | Blood on the Sand | - | - | 6 | 20 | Deal 5 damage to yourself |
-Draw | Please the Crowd | - | - | - | - | At end of turn: 20 SP + 2 Cards per enemy defeated |
-Draw | _Ominous Choir Swell_ | - | - | - | ? | Draw a card for every airborne and grounded enemy |
-Draw | _Desperate Struggle_ | - | - | 4 | 5 | Discard your hand and draw 4 cards. Deal damage to EVERYONE equal to number of cards discarded.|
+Type of Card|Title                 |Modifier|Position|Damage|Upper Block|Lower Block|Heal|Draw|Discard|Spectacle Points|Extra effect                                                                                   |
+------------|----------------------|--------|--------|------|-----------|-----------|----|----|-------|----------------|-----------------------------------------------------------------------------------------------|
+Attack      |Punch                 |        |Upper   |2     |           |           |    |1   |       |10              |                                                                                               |
+Attack      |Kick                  |        |Lower   |5     |           |           |    |    |1      |10              |                                                                                               |
+Attack      |Gladius               |        |Upper   |7     |           |           |    |    |1      |10              |2x SP against Juggle                                                                           |
+Attack      |Headbutt              |        |Upper   |10    |           |           |    |1   |       |30              |Deals 5 damage to yourself                                                                     |
+Attack      |Reckless Open         |        |Lower   |5     |           |           |    |3   |3      |5               |Stuns Enemy                                                                                    |
+Attack      |Judo Throw            |        |Upper   |3     |           |           |    |    |       |10              |3x Damage and SP against Grappled opponent                                                     |
+Attack      |Gallic Suplex         |Grappled|Upper   |8     |           |           |    |1   |       |35              |Can Only Target Grappled Opponents                                                             |
+Attack      |Lariat                |Grounded|Upper   |3     |           |           |    |1   |       |20              |If target is blocking: Cancelled and target gets 2x damage buff against you                    |
+Attack      |Flying Cross Body     |Grounded|Lower   |6     |           |           |    |    |       |8               |Hits up to 3 targets, SP multiplied by targets, damage divided by targets                      |
+Attack      |Calling Card          |        |Lower   |1     |           |           |    |1   |       |1               |If this attack kills an enemy, the card permanently gains +1 attack and +5SP.                  |
+Attack      |Dropkick              |        |Lower   |3     |           |           |    |    |       |10              |ground user                                                                                    |
+Attack      |Spartackle            |        |Lower   |5     |           |           |    |    |       |10              |x2 Damage on Grounded Enemy                                                                    |
+Modifier    |Throw                 |Juggled |        |      |           |           |    |    |       |10              |                                                                                               |
+Modifier    |Trip                  |Grounded|        |      |           |           |    |    |       |10              |                                                                                               |
+Modifer     |Grapple               |Grappled|        |      |           |           |    |    |       |10              |                                                                                               |
+Modifier    |Kip Up                |        |        |      |           |           |5   |    |       |15              |Removes Grounded                                                                               |
+Modifier    |Showoff               |        |        |      |           |           |15  |    |1      |                |Double SP on next combo                                                                        |
+Modifier    |Dramatic Tattoo Reveal|        |        |      |           |           |    |    |       |15              |Reduce attack of all enemies by 25% next turn.                                                 |
+Modifier    |Shout Your Move Name  |        |        |      |           |           |    |    |       |                |All enemies gain 1 block. Gain 10 SP on subsequent cards played this turn (unique for turn)    |
+Block       |Upper Block           |        |        |      |           |           |    |    |1      |0               |Add 1 upper block                                                                              |
+Block       |Lower Block           |        |        |      |           |           |    |    |1      |0               |Add 1 lower block                                                                              |
+Block       |Full Block            |        |        |      |           |           |    |    |2      |0               |Add 1 upper and lower block                                                                    |
+Block       |Come Closer           |        |        |      |           |           |    |    |       |10              |If an enemy attacks you this turn, deal 5 damage and gain 10SP.                                |
+Draw        |Kiss the Ring         |        |        |      |           |           |    |4   |       |0               |                                                                                               |
+Draw        |Blood on the Sand     |        |        |      |           |           |    |6   |       |20              |Deal 5 damage to yourself                                                                      |
+Draw        |Please the Crowd      |        |        |      |           |           |    |    |       |                |At end of turn: 20 SP + 2 Cards per enemy defeated                                             |
+
+                                                                                          
 
 CARA'S CRAZY KARD CONCEPTS KORNER
 
@@ -153,18 +151,26 @@ _Double Down_ - Play only after playing the same card twice in a row this turn. 
 
 </summary>
 
-Title | Card 1 | Card 2 | Card 3 | Card 4 | Effect - Damage | Effect - Draw | Effect - SPs | Effect - Other|
--- | -- | -- | -- | -- | -- | -- | -- | --
-Pummel | Punch | Punch | - | - | - | 1 | 10 | -
-Machine Gun Kicks / _All Roads Builder_ | Kick | Kick | Kick | - | - | - | 20 | Combo x 2
-Brain Cell Killer / _The Antithinker_| Headbutt | Headbutt | Headbutt | - | 10 | - | 20 | Ends turn and all block cards discarded
-... And stay there / _Per Aspera Ad Astra_ | Throw | Kick | Kick | - | - | - | 20 | Opponent doesn't land on their turn
-Simple Combo / _Another Day Another Denari_| Punch | Punch | Block | - | - | -1 | 10 | | [this should be an illegal combo]
-Can't touch this/ _Hadrian's Wall_ | Block | Block | Block | - | - | - | 20 | |
-Ragdoll / _Overwhelm_ | Throw | [Attack] | Slam | [Attack] | - | - | 40 | Stuns Enemy |
-Footwork / _Is It The Sandals?_| Trip | Kick | Slam | Kick | - | - | 100 | x4 Damage |
-_Through Hardship, These Scars_ | Block | Block | Attack| - | - | - | 20 | Gain additional SP equal to damage taken this turn. Gain 1 block next turn. |
-_Ides Of March_ | ?| ?| ?| - | - | - | ?| Pick an enemy. Deal all other enemies' combined attack damage to them. |
+Title                        |Card 1              |Card 2                |Card 3           |Card 4    |Effect - Damage|Effect Heal|Effect - Draw|Effect Discard|Effect - SPs|Effect - Other                                                                     
+-----------------------------|--------------------|----------------------|-----------------|----------|---------------|-----------|-------------|--------------|------------|-----------------------------------------------------------------------------------
+Pummel                       |Punch               |Punch                 |\-               |          |               |           |1            |              |10          |\-                                                                                 
+Machine Gun Kicks            |Kick                |Kick                  |Kick             |          |               |           |             |              |20          |Combo x 2                                                                          
+The Antithinker              |Headbutt            |Headbutt              |Headbutt         |          |10             |           |             |              |20          |Ends turn and all block cards discarded                                            
+... And stay there           |Lariat              |Kick                  |Throw            |          |               |           |             |              |20          |Opponent doesn't land on their turn                                                
+Another Day Another Denari   |Punch               |Punch                 |Block            |          |               |           |             |1             |10          |                                                                                   
+Hadrian's Wall               |Block               |Block                 |Block            |          |               |           |2            |              |20          |                                                                                   
+Overwhelm                    |Throw               |Gladius               |Lariat           |Spartackle|               |           |             |              |40          |Stuns Enemy                                                                        
+Footwork / Is It The Sandals?|Showoff             |Come Closer           |Trip             |Dropkick  |               |           |             |              |100         |x4 Damage                                                                          
+Through Hardship, These Scars|Block               |Block                 |Blood on the sand|          |               |           |             |              |20          |Gain additional SP equal to damage taken this turn. Gain 1 of each block next turn.
+Gladiate                     |Gladius             |Throw                 |Gladius          |          |5              |           |             |              |20          |                                                                                   
+Gratuitous Backflip          |Kip Up              |Showoff               |Reckless Open    |          |               |           |             |              |50          |if Reckless Open blocked, user stunned                                             
+Swear Vengeance              |Please the Crowd    |Headbutt              |Calling Card     |          |               |           |             |              |            |if Enemy health < 20%, enemy dies. If player Health < 20%, +50 SP                  
+Scotch Mist                  |Shout Your Move Name|Flying Cross Body     |Headbutt         |          |5              |           |             |              |40          |Damage to all targets                                                              
+Incite Riot                  |Come Closer         |Dramatic Tattoo Reveal|Block            |          |               |20         |             |              |            |10 damage to random enemy                                                          
+Et Too Brutal                |Grapple             |Judo Throw            |Blood on the Sand|          |9              |           |             |              |50          |5 damage to self                                                                   
+Gore'um Ipsum                |Grapple             |Gallic Suplex         |Full Block       |          |5              |           |1            |              |50          |                                                                                   
+Handspring                   |Dropkick            |Kip Up                |                 |          |               |           |             |              |100         |                                                                                   
+Get Political                |Kiss the Ring       |Reckless Open         |Blood on the Sand|          |               |           |             |              |30          |removes 1 random block from all enemies                                            
 
 
 </summary>
