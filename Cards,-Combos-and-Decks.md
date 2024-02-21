@@ -82,3 +82,13 @@
 | Pummel            | Pummel             | Et Too Brutal | Footwork            | The Antithinker | Overwhelm          |
 | Gladiate          | Gladiate           | Get Political | Handspring          | Scotch Mist     | Incite Riot        |
 | Machine Gun Kicks | ... And stay there | Gore'um Ipsum | Gratuitous Backflip | Swear Vengeance | ... And stay there |
+
+
+# Enemy Decks
+| Enemy Deck 1 | Enemy Deck 2      | Enemy Deck 3 | Enemy Deck 4  | Enemy Deck 5      | Enemy Deck 6 |
+| ------------ | ----------------- | ------------ | ------------- | ----------------- | ------------ |
+| Punch        | Headbutt          | Punch        | Reckless Open | Punch             | Headbutt     |
+| Kick         | Blood on the Sand | Kick         | Kick          | Flying Cross Body | Upper Block  |
+|              |                   | Headbutt     |               |                   | Lower Block  |
+|              |                   |              |               |                   | Full Block   |
+|              |                   |              |               |                   | Showoff      |
