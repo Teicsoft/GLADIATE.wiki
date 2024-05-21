@@ -217,7 +217,6 @@ Packs are made of either 1 card multiple times, or 2 cards that work together pl
 ![Untitled Diagram drawio](https://github.com/Teicsoft/SpectacleCardGame/assets/4244864/88cc63f6-93ea-48b9-99e8-c3324b097c6f)
 
 A flowchart of the main gameplay loop
-[Link to Original flowchart file, editable on drawio](https://drive.google.com/file/d/1vo9kHDXwtBaCDfIfbHLKpZxeRDveMFuT/view?usp=sharing)
 
 
 </summary>
