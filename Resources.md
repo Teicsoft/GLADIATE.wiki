@@ -3,7 +3,6 @@
 ## Table of Contents
 * [Development ](https://github.com/Teicsoft/SpectacleCardGame/wiki/Resources#development)
 * [Dev Tutorials](https://github.com/Teicsoft/SpectacleCardGame/wiki/Resources#tutorials)
-* [Art](https://github.com/Teicsoft/SpectacleCardGame/wiki/Resources#art)
 * [Music](https://github.com/Teicsoft/SpectacleCardGame/wiki/Resources#music)
 * [Meetings/Project](https://github.com/Teicsoft/SpectacleCardGame/wiki/Resources#meetings--project-docs)
 * [Misc](https://github.com/Teicsoft/SpectacleCardGame/wiki/Resources#misc)
