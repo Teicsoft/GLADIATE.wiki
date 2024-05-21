@@ -107,11 +107,6 @@
 
 </summary>
 
-### Meeting
-* [Project Meeting Slides](https://docs.google.com/presentation/d/1_5l7nr3f34bl-zSfqBtAuV4228g4Oddz2ZWCoym1M70/edit?usp=sharing)
-* [Project Meeting Notes](https://docs.google.com/document/d/1UmBiAXguAcd6Q_rXr1Ded5aCSllq4rBncHrW7eVTHZo/edit#heading=h.hhevn0icya3z)
-* [Sprint 2 Planning Meeting](https://docs.google.com/document/d/1oZvegUW154WXxg8oMKsACX6B8p-05pS8HXE9ilDpL8o/edit#heading=h.hhevn0icya3z)
-* [Sprint 3 Planning Meeting](https://docs.google.com/document/d/105-dxRTfj8yEtWHm61xeG_ppiKTdsuZyobaTbOCEU3M/edit#heading=h.6rbq8cwoqzn)
 
 ### Licenses
 * [CC-BY-NC-SA](https://github.com/Gibberlings3/GitHub-Templates/blob/master/License-Templates/CC-BY-NC-SA-4.0/LICENSE-CC-BY-NC-SA-4.0.md)
